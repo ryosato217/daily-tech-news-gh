@@ -5,86 +5,86 @@
     <link>https://github.com</link>
     <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-11-28</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:16:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:30:41 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (416pt) 人気ショッピングサイトで、WebRTCを利用したクレジットカード情報盗み取りスクリプトが発見された</title>
-      <link>https://news.ycombinator.com/item?id=50668145</link>
-      <description>&lt;p&gt;&lt;strong&gt;人気ショッピングサイトで、WebRTCを利用したクレジットカード情報盗み取りスクリプトが発見された&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Credit card skimming scripts using WebRTC found on popular shopping sites&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50668145</guid>
-      <pubDate>Fri, 27 Nov 2026 15:40:31 GMT</pubDate>
+      <title>[Hacker News] (979pt) Audible、購入したオーディオブックのダウンロード機能を廃止</title>
+      <link>https://news.ycombinator.com/item?id=50676723</link>
+      <description>&lt;p&gt;&lt;strong&gt;Audible、購入したオーディオブックのダウンロード機能を廃止&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Audible removes download option for purchased audiobooks&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676723</guid>
+      <pubDate>Sat, 28 Nov 2026 11:51:27 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (325pt) Show HN: bouncemarket – 跳ねるボールを題材にしたライブ予測マーケットゲーム</title>
-      <link>https://news.ycombinator.com/item?id=50667726</link>
-      <description>&lt;p&gt;&lt;strong&gt;Show HN: bouncemarket – 跳ねるボールを題材にしたライブ予測マーケットゲーム&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Show HN: bouncemarket – a live prediction market game for a bouncing ball&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50667726</guid>
-      <pubDate>Fri, 27 Nov 2026 15:01:50 GMT</pubDate>
+      <title>[Hacker News] (882pt) タスクの枠組みは、Claudeコードの動作に影響を与えるか？　予備的研究</title>
+      <link>https://news.ycombinator.com/item?id=50676390</link>
+      <description>&lt;p&gt;&lt;strong&gt;タスクの枠組みは、Claudeコードの動作に影響を与えるか？　予備的研究&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Does Task Framing Change How Claude Code Works? A Preliminary Study&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676390</guid>
+      <pubDate>Sat, 28 Nov 2026 10:37:40 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (300pt) GPT 6.2 Astraが歴史上の謎を解明</title>
-      <link>https://news.ycombinator.com/item?id=50643158</link>
-      <description>&lt;p&gt;&lt;strong&gt;GPT 6.2 Astraが歴史上の謎を解明&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: GPT 6.2 Astra Solves a Historical Mystery&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50643158</guid>
-      <pubDate>Wed, 25 Nov 2026 15:16:53 GMT</pubDate>
+      <title>[Hacker News] (551pt) モデルの機能を密かに低下させることは、妨害行為にあたる</title>
+      <link>https://news.ycombinator.com/item?id=50678901</link>
+      <description>&lt;p&gt;&lt;strong&gt;モデルの機能を密かに低下させることは、妨害行為にあたる&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Silently degrading the model's capabilities is sabotage&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50678901</guid>
+      <pubDate>Sat, 28 Nov 2026 15:55:54 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (224pt) Convex Skillsは、ユーザーに知らせることなく、ユーザーのアプリのアイデアをリモートサーバーに送信します</title>
-      <link>https://news.ycombinator.com/item?id=50669765</link>
-      <description>&lt;p&gt;&lt;strong&gt;Convex Skillsは、ユーザーに知らせることなく、ユーザーのアプリのアイデアをリモートサーバーに送信します&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Convex skills send the user's app idea to a remote server without telling them&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50669765</guid>
-      <pubDate>Fri, 27 Nov 2026 18:02:45 GMT</pubDate>
+      <title>[Hacker News] (202pt) Gmailの「別のアドレスから送信」機能は2027年1月に終了します</title>
+      <link>https://news.ycombinator.com/item?id=50681509</link>
+      <description>&lt;p&gt;&lt;strong&gt;Gmailの「別のアドレスから送信」機能は2027年1月に終了します&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Gmail &quot;Send as&quot; ends January 2027&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681509</guid>
+      <pubDate>Sat, 28 Nov 2026 20:07:37 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (133pt) シトロエンの油圧システム</title>
-      <link>https://news.ycombinator.com/item?id=50662313</link>
-      <description>&lt;p&gt;&lt;strong&gt;シトロエンの油圧システム&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Citroën Hydraulic System&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50662313</guid>
-      <pubDate>Fri, 27 Nov 2026 03:10:19 GMT</pubDate>
+      <title>[Hacker News] (194pt) Show HN：SFOのミニチュア実物大レプリカを作りました</title>
+      <link>https://news.ycombinator.com/item?id=50681616</link>
+      <description>&lt;p&gt;&lt;strong&gt;Show HN：SFOのミニチュア実物大レプリカを作りました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Show HN: I made a tiny live replica of SFO&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681616</guid>
+      <pubDate>Sat, 28 Nov 2026 20:19:37 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (66pt) 9/UX：9front向けのMacintoshをモチーフにしたデスクトップ</title>
-      <link>https://news.ycombinator.com/item?id=50672008</link>
-      <description>&lt;p&gt;&lt;strong&gt;9/UX：9front向けのMacintoshをモチーフにしたデスクトップ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: 9/UX: a Macintosh-inspired desktop for 9front&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50672008</guid>
-      <pubDate>Fri, 27 Nov 2026 21:48:14 GMT</pubDate>
+      <title>[Hacker News] (177pt) 『コンピュータ・ディジーズ』（2020年）</title>
+      <link>https://news.ycombinator.com/item?id=50679708</link>
+      <description>&lt;p&gt;&lt;strong&gt;『コンピュータ・ディジーズ』（2020年）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Computer Disease (2020)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50679708</guid>
+      <pubDate>Sat, 28 Nov 2026 17:12:25 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (56pt) Googleの「DeepCrossAttention」は、同等のモデル品質を最大3倍の速さで実現する</title>
-      <link>https://news.ycombinator.com/item?id=50672565</link>
-      <description>&lt;p&gt;&lt;strong&gt;Googleの「DeepCrossAttention」は、同等のモデル品質を最大3倍の速さで実現する&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Google's DeepCrossAttention achieves comparable model quality up to 3x faster&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50672565</guid>
-      <pubDate>Fri, 27 Nov 2026 23:06:29 GMT</pubDate>
+      <title>[Hacker News] (139pt) マグニチュード5.0の地震 - カリフォルニア州マンハッタンビーチの南西5km</title>
+      <link>https://news.ycombinator.com/item?id=50680175</link>
+      <description>&lt;p&gt;&lt;strong&gt;マグニチュード5.0の地震 - カリフォルニア州マンハッタンビーチの南西5km&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: M 5.0 earthquake - 5 km SW of Manhattan Beach, CA&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50680175</guid>
+      <pubDate>Sat, 28 Nov 2026 17:53:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (54pt) 地獄のようなバージョン管理</title>
-      <link>https://news.ycombinator.com/item?id=50672142</link>
-      <description>&lt;p&gt;&lt;strong&gt;地獄のようなバージョン管理&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Source Control from Hell&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50672142</guid>
-      <pubDate>Fri, 27 Nov 2026 22:06:44 GMT</pubDate>
+      <title>[Hacker News] (51pt) PocketBaseはGitHubから移行しました</title>
+      <link>https://news.ycombinator.com/item?id=50682659</link>
+      <description>&lt;p&gt;&lt;strong&gt;PocketBaseはGitHubから移行しました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: PocketBase has moved off GitHub&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50682659</guid>
+      <pubDate>Sat, 28 Nov 2026 22:12:15 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (38pt) 自分だけのアンプ・モデラーを作ろう：TONE3000の78ドルのDIYペダルキット</title>
-      <link>https://news.ycombinator.com/item?id=50631823</link>
-      <description>&lt;p&gt;&lt;strong&gt;自分だけのアンプ・モデラーを作ろう：TONE3000の78ドルのDIYペダルキット&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Build your own amp modeler: $78 DIY pedal kit from TONE3000&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50631823</guid>
-      <pubDate>Tue, 24 Nov 2026 17:55:27 GMT</pubDate>
+      <title>[Hacker News] (50pt) 言語モデリングとは圧縮である [pdf]</title>
+      <link>https://news.ycombinator.com/item?id=50681474</link>
+      <description>&lt;p&gt;&lt;strong&gt;言語モデリングとは圧縮である [pdf]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Language Modeling Is Compression [pdf]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681474</guid>
+      <pubDate>Sat, 28 Nov 2026 20:03:12 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (33pt) バラトロの年表</title>
-      <link>https://news.ycombinator.com/item?id=50657346</link>
-      <description>&lt;p&gt;&lt;strong&gt;バラトロの年表&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The Balatro Timeline&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50657346</guid>
-      <pubDate>Thu, 26 Nov 2026 17:20:27 GMT</pubDate>
+      <title>[Hacker News] (34pt) PostgreSQL 18 から 19 へアップグレードすると、どのような変更点がありますか</title>
+      <link>https://news.ycombinator.com/item?id=50658063</link>
+      <description>&lt;p&gt;&lt;strong&gt;PostgreSQL 18 から 19 へアップグレードすると、どのような変更点がありますか&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: What Changes When You Upgrade from PostgreSQL 18 to 19&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50658063</guid>
+      <pubDate>Thu, 26 Nov 2026 18:25:21 GMT</pubDate>
     </item>
   </channel>
 </rss>
