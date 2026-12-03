@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-02</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-03</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:59:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:24:54 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1645pt) Amazon Ergo：高速かつコスト効率に優れたオープンウェイトモデル</title>
-      <link>https://news.ycombinator.com/item?id=50718402</link>
-      <description>&lt;p&gt;&lt;strong&gt;Amazon Ergo：高速かつコスト効率に優れたオープンウェイトモデル&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Amazon Ergo: A fast, cost-effective open-weights model&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50718402</guid>
-      <pubDate>Tue, 01 Dec 2026 17:52:30 GMT</pubDate>
+      <title>[Hacker News] (616pt) Cloudflareは2027年に完全なポスト量子対応となる予定です</title>
+      <link>https://news.ycombinator.com/item?id=50744609</link>
+      <description>&lt;p&gt;&lt;strong&gt;Cloudflareは2027年に完全なポスト量子対応となる予定です&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Cloudflare will be fully post-quantum in 2027&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50744609</guid>
+      <pubDate>Thu, 03 Dec 2026 12:26:38 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (622pt) Advent of Code 2026</title>
-      <link>https://news.ycombinator.com/item?id=50698717</link>
-      <description>&lt;p&gt;&lt;strong&gt;Advent of Code 2026&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Advent of Code 2026&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698717</guid>
-      <pubDate>Mon, 30 Nov 2026 11:52:50 GMT</pubDate>
+      <title>[Hacker News] (306pt) プレリュード 9B オープン・ヨーロピアン・モデル</title>
+      <link>https://news.ycombinator.com/item?id=50749376</link>
+      <description>&lt;p&gt;&lt;strong&gt;プレリュード 9B オープン・ヨーロピアン・モデル&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Prelude 9B open European model&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749376</guid>
+      <pubDate>Thu, 03 Dec 2026 17:32:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (365pt) CellGemma – 新たながん治療法の発見を加速させるために構築されたモデル</title>
-      <link>https://news.ycombinator.com/item?id=50726701</link>
-      <description>&lt;p&gt;&lt;strong&gt;CellGemma – 新たながん治療法の発見を加速させるために構築されたモデル&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: CellGemma – Model built to help accelerate discovery of new cancer therapies&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50726701</guid>
-      <pubDate>Wed, 02 Dec 2026 08:41:23 GMT</pubDate>
+      <title>[Hacker News] (258pt) MiniMax M4のご紹介</title>
+      <link>https://news.ycombinator.com/item?id=50747624</link>
+      <description>&lt;p&gt;&lt;strong&gt;MiniMax M4のご紹介&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Introducing MiniMax M4&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50747624</guid>
+      <pubDate>Thu, 03 Dec 2026 15:52:34 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (340pt) コード駆動型のAIイラストは、画像モデルから生成された画像よりも有用である</title>
-      <link>https://news.ycombinator.com/item?id=50724017</link>
-      <description>&lt;p&gt;&lt;strong&gt;コード駆動型のAIイラストは、画像モデルから生成された画像よりも有用である&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Code-driven AI illustrations are more useful than images from image models&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50724017</guid>
-      <pubDate>Wed, 02 Dec 2026 01:56:11 GMT</pubDate>
+      <title>[Hacker News] (238pt) オープンウェイトモデルはどれほど遅れをとっているのか？</title>
+      <link>https://news.ycombinator.com/item?id=50748168</link>
+      <description>&lt;p&gt;&lt;strong&gt;オープンウェイトモデルはどれほど遅れをとっているのか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: How Far Behind Are Open-Weight Models?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50748168</guid>
+      <pubDate>Thu, 03 Dec 2026 16:22:57 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (313pt) こんな風に話す人には信用してはいけない</title>
-      <link>https://news.ycombinator.com/item?id=50728302</link>
-      <description>&lt;p&gt;&lt;strong&gt;こんな風に話す人には信用してはいけない&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Don't Trust People Who Talk Like This&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50728302</guid>
-      <pubDate>Wed, 02 Dec 2026 12:37:23 GMT</pubDate>
+      <title>[Hacker News] (232pt) COBOL向けLaravel</title>
+      <link>https://news.ycombinator.com/item?id=50748433</link>
+      <description>&lt;p&gt;&lt;strong&gt;COBOL向けLaravel&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Laravel for COBOL&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50748433</guid>
+      <pubDate>Thu, 03 Dec 2026 16:37:44 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (282pt) OpenMono：オープンソースのmonoフォント</title>
-      <link>https://news.ycombinator.com/item?id=50724381</link>
-      <description>&lt;p&gt;&lt;strong&gt;OpenMono：オープンソースのmonoフォント&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: OpenMono: The open-source mono font&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50724381</guid>
-      <pubDate>Wed, 02 Dec 2026 02:50:06 GMT</pubDate>
+      <title>[Hacker News] (213pt) Rexは現在、どなたでもご利用いただけます</title>
+      <link>https://news.ycombinator.com/item?id=50749139</link>
+      <description>&lt;p&gt;&lt;strong&gt;Rexは現在、どなたでもご利用いただけます&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Rex is now available to everyone&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749139</guid>
+      <pubDate>Thu, 03 Dec 2026 17:20:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (250pt) TinyGo 0.45.0</title>
-      <link>https://news.ycombinator.com/item?id=50724771</link>
-      <description>&lt;p&gt;&lt;strong&gt;TinyGo 0.45.0&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: TinyGo 0.45.0&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50724771</guid>
-      <pubDate>Wed, 02 Dec 2026 03:49:59 GMT</pubDate>
+      <title>[Hacker News] (94pt) ステラー海牛：人間の手によって引き起こされた、史上初の海洋哺乳類の絶滅</title>
+      <link>https://news.ycombinator.com/item?id=50713045</link>
+      <description>&lt;p&gt;&lt;strong&gt;ステラー海牛：人間の手によって引き起こされた、史上初の海洋哺乳類の絶滅&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Steller's sea cow: First historical extinction of a marine mammal at human hands&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50713045</guid>
+      <pubDate>Tue, 01 Dec 2026 10:17:41 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (175pt) 「苦い教訓」があなたのAI工場を食い尽くした</title>
-      <link>https://news.ycombinator.com/item?id=50727922</link>
-      <description>&lt;p&gt;&lt;strong&gt;「苦い教訓」があなたのAI工場を食い尽くした&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The Bitter Lesson Ate Your AI Factory&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50727922</guid>
-      <pubDate>Wed, 02 Dec 2026 11:52:13 GMT</pubDate>
+      <title>[Hacker News] (88pt) S3 Wormholeの立ち上げ</title>
+      <link>https://news.ycombinator.com/item?id=50736311</link>
+      <description>&lt;p&gt;&lt;strong&gt;S3 Wormholeの立ち上げ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Launching S3 Wormhole&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50736311</guid>
+      <pubDate>Wed, 02 Dec 2026 21:15:08 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (89pt) 「AI」に対する異論</title>
-      <link>https://news.ycombinator.com/item?id=50729515</link>
-      <description>&lt;p&gt;&lt;strong&gt;「AI」に対する異論&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Objections to &quot;AI&quot;&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50729515</guid>
-      <pubDate>Wed, 02 Dec 2026 14:34:39 GMT</pubDate>
+      <title>[Hacker News] (59pt) Tailscale v1.106 におけるポスト量子鍵交換</title>
+      <link>https://news.ycombinator.com/item?id=50750276</link>
+      <description>&lt;p&gt;&lt;strong&gt;Tailscale v1.106 におけるポスト量子鍵交換&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Post-quantum key exchange in Tailscale v1.106&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50750276</guid>
+      <pubDate>Thu, 03 Dec 2026 18:29:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (46pt) エコノミスト誌の調査によると、生徒の携帯電話を預かることで、年間1～2週間分の学習効果が得られることが判明した</title>
-      <link>https://news.ycombinator.com/item?id=50728799</link>
-      <description>&lt;p&gt;&lt;strong&gt;エコノミスト誌の調査によると、生徒の携帯電話を預かることで、年間1～2週間分の学習効果が得られることが判明した&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Economist finds locking up students' phones adds 1–2 weeks of learning a year&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50728799</guid>
-      <pubDate>Wed, 02 Dec 2026 13:30:34 GMT</pubDate>
+      <title>[Hacker News] (31pt) ある男性が、1994年式のジープ・チェロキーをChatGPTに接続した</title>
+      <link>https://news.ycombinator.com/item?id=50736151</link>
+      <description>&lt;p&gt;&lt;strong&gt;ある男性が、1994年式のジープ・チェロキーをChatGPTに接続した&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Man Hooks Up His 1994 Jeep Cherokee to ChatGPT&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50736151</guid>
+      <pubDate>Wed, 02 Dec 2026 21:04:24 GMT</pubDate>
     </item>
   </channel>
 </rss>
