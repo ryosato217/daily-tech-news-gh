@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-03</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-05</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:24:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:46:34 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (616pt) Cloudflareは2027年に完全なポスト量子対応となる予定です</title>
-      <link>https://news.ycombinator.com/item?id=50744609</link>
-      <description>&lt;p&gt;&lt;strong&gt;Cloudflareは2027年に完全なポスト量子対応となる予定です&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Cloudflare will be fully post-quantum in 2027&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50744609</guid>
-      <pubDate>Thu, 03 Dec 2026 12:26:38 GMT</pubDate>
+      <title>[Hacker News] (732pt) AIは、NSAが2015年から把握していた暗号攻撃を再発見したのだろうか？</title>
+      <link>https://news.ycombinator.com/item?id=50762585</link>
+      <description>&lt;p&gt;&lt;strong&gt;AIは、NSAが2015年から把握していた暗号攻撃を再発見したのだろうか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Did AI rediscover a cryptographic attack NSA had known since 2015?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762585</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:11 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (306pt) プレリュード 9B オープン・ヨーロピアン・モデル</title>
-      <link>https://news.ycombinator.com/item?id=50749376</link>
-      <description>&lt;p&gt;&lt;strong&gt;プレリュード 9B オープン・ヨーロピアン・モデル&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Prelude 9B open European model&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749376</guid>
-      <pubDate>Thu, 03 Dec 2026 17:32:51 GMT</pubDate>
+      <title>[Hacker News] (390pt) CleanYourTV：Android TVおよびGoogle TVから広告や不要な機能を削除</title>
+      <link>https://news.ycombinator.com/item?id=50762368</link>
+      <description>&lt;p&gt;&lt;strong&gt;CleanYourTV：Android TVおよびGoogle TVから広告や不要な機能を削除&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: CleanYourTV: Remove Ads and Bloat from Android TV and Google TV&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762368</guid>
+      <pubDate>Fri, 04 Dec 2026 15:44:29 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (258pt) MiniMax M4のご紹介</title>
-      <link>https://news.ycombinator.com/item?id=50747624</link>
-      <description>&lt;p&gt;&lt;strong&gt;MiniMax M4のご紹介&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Introducing MiniMax M4&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50747624</guid>
-      <pubDate>Thu, 03 Dec 2026 15:52:34 GMT</pubDate>
+      <title>[Hacker News] (340pt) 汝らは、いったいどの三位一体の異端に陥ったのか？</title>
+      <link>https://news.ycombinator.com/item?id=50764235</link>
+      <description>&lt;p&gt;&lt;strong&gt;汝らは、いったいどの三位一体の異端に陥ったのか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Into which trinitarian heresy hath ye fallen?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764235</guid>
+      <pubDate>Fri, 04 Dec 2026 17:48:54 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (238pt) オープンウェイトモデルはどれほど遅れをとっているのか？</title>
-      <link>https://news.ycombinator.com/item?id=50748168</link>
-      <description>&lt;p&gt;&lt;strong&gt;オープンウェイトモデルはどれほど遅れをとっているのか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: How Far Behind Are Open-Weight Models?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50748168</guid>
-      <pubDate>Thu, 03 Dec 2026 16:22:57 GMT</pubDate>
+      <title>[Hacker News] (284pt) クロードは今でも、古い脱獄の脆弱性に引っかかってしまう</title>
+      <link>https://news.ycombinator.com/item?id=50764475</link>
+      <description>&lt;p&gt;&lt;strong&gt;クロードは今でも、古い脱獄の脆弱性に引っかかってしまう&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Claude still falls for old jailbreak exploits&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764475</guid>
+      <pubDate>Fri, 04 Dec 2026 18:03:19 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (232pt) COBOL向けLaravel</title>
-      <link>https://news.ycombinator.com/item?id=50748433</link>
-      <description>&lt;p&gt;&lt;strong&gt;COBOL向けLaravel&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Laravel for COBOL&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50748433</guid>
-      <pubDate>Thu, 03 Dec 2026 16:37:44 GMT</pubDate>
+      <title>[Hacker News] (236pt) 信頼できる情報筋から、ECC P-256が故障したという話を今聞いたばかりだ</title>
+      <link>https://news.ycombinator.com/item?id=50767100</link>
+      <description>&lt;p&gt;&lt;strong&gt;信頼できる情報筋から、ECC P-256が故障したという話を今聞いたばかりだ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: I just heard from a reliable source that ECC P-256 was broken&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50767100</guid>
+      <pubDate>Fri, 04 Dec 2026 21:25:29 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (213pt) Rexは現在、どなたでもご利用いただけます</title>
-      <link>https://news.ycombinator.com/item?id=50749139</link>
-      <description>&lt;p&gt;&lt;strong&gt;Rexは現在、どなたでもご利用いただけます&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Rex is now available to everyone&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749139</guid>
-      <pubDate>Thu, 03 Dec 2026 17:20:53 GMT</pubDate>
+      <title>[Hacker News] (198pt) トラック事故で希少本が焼失、オークランド在住の男性の将来が暗転</title>
+      <link>https://news.ycombinator.com/item?id=50764364</link>
+      <description>&lt;p&gt;&lt;strong&gt;トラック事故で希少本が焼失、オークランド在住の男性の将来が暗転&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Rare books destroyed in truck crash, upending Oakland man's future&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764364</guid>
+      <pubDate>Fri, 04 Dec 2026 17:56:12 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (94pt) ステラー海牛：人間の手によって引き起こされた、史上初の海洋哺乳類の絶滅</title>
-      <link>https://news.ycombinator.com/item?id=50713045</link>
-      <description>&lt;p&gt;&lt;strong&gt;ステラー海牛：人間の手によって引き起こされた、史上初の海洋哺乳類の絶滅&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Steller's sea cow: First historical extinction of a marine mammal at human hands&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50713045</guid>
-      <pubDate>Tue, 01 Dec 2026 10:17:41 GMT</pubDate>
+      <title>[Hacker News] (161pt) 次の章：サンダーバード・テクノロジーズ社</title>
+      <link>https://news.ycombinator.com/item?id=50764602</link>
+      <description>&lt;p&gt;&lt;strong&gt;次の章：サンダーバード・テクノロジーズ社&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Our next chapter: Thunderbird Technologies Corporation&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764602</guid>
+      <pubDate>Fri, 04 Dec 2026 18:12:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (88pt) S3 Wormholeの立ち上げ</title>
-      <link>https://news.ycombinator.com/item?id=50736311</link>
-      <description>&lt;p&gt;&lt;strong&gt;S3 Wormholeの立ち上げ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Launching S3 Wormhole&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50736311</guid>
-      <pubDate>Wed, 02 Dec 2026 21:15:08 GMT</pubDate>
+      <title>[Hacker News] (125pt) フロンティアのペースを決定するためのモデル能力の評価</title>
+      <link>https://news.ycombinator.com/item?id=50765700</link>
+      <description>&lt;p&gt;&lt;strong&gt;フロンティアのペースを決定するためのモデル能力の評価&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Measuring model capabilities for pacing the frontier&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50765700</guid>
+      <pubDate>Fri, 04 Dec 2026 19:32:35 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (59pt) Tailscale v1.106 におけるポスト量子鍵交換</title>
-      <link>https://news.ycombinator.com/item?id=50750276</link>
-      <description>&lt;p&gt;&lt;strong&gt;Tailscale v1.106 におけるポスト量子鍵交換&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Post-quantum key exchange in Tailscale v1.106&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50750276</guid>
-      <pubDate>Thu, 03 Dec 2026 18:29:02 GMT</pubDate>
+      <title>[Hacker News] (113pt) オープンソースのボリュームキャプチャ</title>
+      <link>https://news.ycombinator.com/item?id=50764457</link>
+      <description>&lt;p&gt;&lt;strong&gt;オープンソースのボリュームキャプチャ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Open Source Volumetric Capture&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764457</guid>
+      <pubDate>Fri, 04 Dec 2026 18:01:59 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (31pt) ある男性が、1994年式のジープ・チェロキーをChatGPTに接続した</title>
-      <link>https://news.ycombinator.com/item?id=50736151</link>
-      <description>&lt;p&gt;&lt;strong&gt;ある男性が、1994年式のジープ・チェロキーをChatGPTに接続した&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Man Hooks Up His 1994 Jeep Cherokee to ChatGPT&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50736151</guid>
-      <pubDate>Wed, 02 Dec 2026 21:04:24 GMT</pubDate>
+      <title>[Hacker News] (68pt) P‑256、ED25519、およびCurve25519 を使用して SSH キーおよび PGP キーを検索・更新する方法</title>
+      <link>https://news.ycombinator.com/item?id=50767789</link>
+      <description>&lt;p&gt;&lt;strong&gt;P‑256、ED25519、およびCurve25519 を使用して SSH キーおよび PGP キーを検索・更新する方法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50767789</guid>
+      <pubDate>Fri, 04 Dec 2026 22:28:51 GMT</pubDate>
     </item>
   </channel>
 </rss>
