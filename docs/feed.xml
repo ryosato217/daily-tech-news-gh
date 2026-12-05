@@ -5,86 +5,86 @@
     <link>https://github.com</link>
     <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-05</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:46:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:55:37 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (732pt) AIは、NSAが2015年から把握していた暗号攻撃を再発見したのだろうか？</title>
-      <link>https://news.ycombinator.com/item?id=50762585</link>
-      <description>&lt;p&gt;&lt;strong&gt;AIは、NSAが2015年から把握していた暗号攻撃を再発見したのだろうか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Did AI rediscover a cryptographic attack NSA had known since 2015?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762585</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:11 GMT</pubDate>
+      <title>[Hacker News] (966pt) あなたの注意を引くには10万ドルかかります</title>
+      <link>https://news.ycombinator.com/item?id=50772169</link>
+      <description>&lt;p&gt;&lt;strong&gt;あなたの注意を引くには10万ドルかかります&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Your Attention Costs $100k&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50772169</guid>
+      <pubDate>Sat, 05 Dec 2026 10:41:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (390pt) CleanYourTV：Android TVおよびGoogle TVから広告や不要な機能を削除</title>
-      <link>https://news.ycombinator.com/item?id=50762368</link>
-      <description>&lt;p&gt;&lt;strong&gt;CleanYourTV：Android TVおよびGoogle TVから広告や不要な機能を削除&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: CleanYourTV: Remove Ads and Bloat from Android TV and Google TV&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762368</guid>
-      <pubDate>Fri, 04 Dec 2026 15:44:29 GMT</pubDate>
+      <title>[Hacker News] (816pt) 暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明</title>
+      <link>https://news.ycombinator.com/item?id=50775641</link>
+      <description>&lt;p&gt;&lt;strong&gt;暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Joint statement from Anthropic and OpenAI on recent advances in cryptography&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50775641</guid>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (340pt) 汝らは、いったいどの三位一体の異端に陥ったのか？</title>
-      <link>https://news.ycombinator.com/item?id=50764235</link>
-      <description>&lt;p&gt;&lt;strong&gt;汝らは、いったいどの三位一体の異端に陥ったのか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Into which trinitarian heresy hath ye fallen?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764235</guid>
-      <pubDate>Fri, 04 Dec 2026 17:48:54 GMT</pubDate>
+      <title>[Hacker News] (518pt) OpenSSH：「生成されるデフォルトの鍵タイプを ECDSA NISTP384 に変更する」</title>
+      <link>https://news.ycombinator.com/item?id=50772977</link>
+      <description>&lt;p&gt;&lt;strong&gt;OpenSSH：「生成されるデフォルトの鍵タイプを ECDSA NISTP384 に変更する」&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50772977</guid>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (284pt) クロードは今でも、古い脱獄の脆弱性に引っかかってしまう</title>
-      <link>https://news.ycombinator.com/item?id=50764475</link>
-      <description>&lt;p&gt;&lt;strong&gt;クロードは今でも、古い脱獄の脆弱性に引っかかってしまう&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Claude still falls for old jailbreak exploits&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764475</guid>
-      <pubDate>Fri, 04 Dec 2026 18:03:19 GMT</pubDate>
+      <title>[Hacker News] (297pt) Mistral Vibe：分厚いコードベースのためのコーディングエージェント</title>
+      <link>https://news.ycombinator.com/item?id=50774578</link>
+      <description>&lt;p&gt;&lt;strong&gt;Mistral Vibe：分厚いコードベースのためのコーディングエージェント&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Mistral Vibe: The coding agent for chonky codebases&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50774578</guid>
+      <pubDate>Sat, 05 Dec 2026 15:38:36 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (236pt) 信頼できる情報筋から、ECC P-256が故障したという話を今聞いたばかりだ</title>
-      <link>https://news.ycombinator.com/item?id=50767100</link>
-      <description>&lt;p&gt;&lt;strong&gt;信頼できる情報筋から、ECC P-256が故障したという話を今聞いたばかりだ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: I just heard from a reliable source that ECC P-256 was broken&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50767100</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:29 GMT</pubDate>
+      <title>[Hacker News] (181pt) RSSは引き続き利用可能です</title>
+      <link>https://news.ycombinator.com/item?id=50778105</link>
+      <description>&lt;p&gt;&lt;strong&gt;RSSは引き続き利用可能です&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: RSS Still Works&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50778105</guid>
+      <pubDate>Sat, 05 Dec 2026 21:37:19 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (198pt) トラック事故で希少本が焼失、オークランド在住の男性の将来が暗転</title>
-      <link>https://news.ycombinator.com/item?id=50764364</link>
-      <description>&lt;p&gt;&lt;strong&gt;トラック事故で希少本が焼失、オークランド在住の男性の将来が暗転&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Rare books destroyed in truck crash, upending Oakland man's future&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764364</guid>
-      <pubDate>Fri, 04 Dec 2026 17:56:12 GMT</pubDate>
+      <title>[Hacker News] (140pt) DKIMは不運な時期に導入された――あるいは、CVE-2008-0166の20周年おめでとう</title>
+      <link>https://news.ycombinator.com/item?id=50776787</link>
+      <description>&lt;p&gt;&lt;strong&gt;DKIMは不運な時期に導入された――あるいは、CVE-2008-0166の20周年おめでとう&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50776787</guid>
+      <pubDate>Sat, 05 Dec 2026 19:12:56 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (161pt) 次の章：サンダーバード・テクノロジーズ社</title>
-      <link>https://news.ycombinator.com/item?id=50764602</link>
-      <description>&lt;p&gt;&lt;strong&gt;次の章：サンダーバード・テクノロジーズ社&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Our next chapter: Thunderbird Technologies Corporation&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764602</guid>
-      <pubDate>Fri, 04 Dec 2026 18:12:51 GMT</pubDate>
+      <title>[Hacker News] (116pt) OpenBridge：産業用UIの最新標準</title>
+      <link>https://news.ycombinator.com/item?id=50778049</link>
+      <description>&lt;p&gt;&lt;strong&gt;OpenBridge：産業用UIの最新標準&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: OpenBridge, a modern standard for industrial UIs&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50778049</guid>
+      <pubDate>Sat, 05 Dec 2026 21:31:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (125pt) フロンティアのペースを決定するためのモデル能力の評価</title>
-      <link>https://news.ycombinator.com/item?id=50765700</link>
-      <description>&lt;p&gt;&lt;strong&gt;フロンティアのペースを決定するためのモデル能力の評価&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Measuring model capabilities for pacing the frontier&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50765700</guid>
-      <pubDate>Fri, 04 Dec 2026 19:32:35 GMT</pubDate>
+      <title>[Hacker News] (73pt) 少なくとも3つ目のモバイルOSの選択肢が必要である</title>
+      <link>https://news.ycombinator.com/item?id=50776982</link>
+      <description>&lt;p&gt;&lt;strong&gt;少なくとも3つ目のモバイルOSの選択肢が必要である&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The need for at least a third mobile OS option&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50776982</guid>
+      <pubDate>Sat, 05 Dec 2026 19:30:07 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (113pt) オープンソースのボリュームキャプチャ</title>
-      <link>https://news.ycombinator.com/item?id=50764457</link>
-      <description>&lt;p&gt;&lt;strong&gt;オープンソースのボリュームキャプチャ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Open Source Volumetric Capture&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764457</guid>
-      <pubDate>Fri, 04 Dec 2026 18:01:59 GMT</pubDate>
+      <title>[Hacker News] (65pt) 暗号に関する噂がますます具体的になってきている</title>
+      <link>https://news.ycombinator.com/item?id=50777765</link>
+      <description>&lt;p&gt;&lt;strong&gt;暗号に関する噂がますます具体的になってきている&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Cryptography rumors are getting more specific&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50777765</guid>
+      <pubDate>Sat, 05 Dec 2026 20:59:58 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (68pt) P‑256、ED25519、およびCurve25519 を使用して SSH キーおよび PGP キーを検索・更新する方法</title>
-      <link>https://news.ycombinator.com/item?id=50767789</link>
-      <description>&lt;p&gt;&lt;strong&gt;P‑256、ED25519、およびCurve25519 を使用して SSH キーおよび PGP キーを検索・更新する方法&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50767789</guid>
-      <pubDate>Fri, 04 Dec 2026 22:28:51 GMT</pubDate>
+      <title>[Hacker News] (49pt) GTKバインディングをアーカイブしています</title>
+      <link>https://news.ycombinator.com/item?id=50777899</link>
+      <description>&lt;p&gt;&lt;strong&gt;GTKバインディングをアーカイブしています&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: I'm Archiving the GTK Bindings&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50777899</guid>
+      <pubDate>Sat, 05 Dec 2026 21:14:57 GMT</pubDate>
     </item>
   </channel>
 </rss>
