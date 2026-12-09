@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-08</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-09</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:01:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:30:55 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (830pt) HNの皆様、ありがとうございます：数学の6年間</title>
-      <link>https://news.ycombinator.com/item?id=50798828</link>
-      <description>&lt;p&gt;&lt;strong&gt;HNの皆様、ありがとうございます：数学の6年間&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Thank You HN: Six Years of Mathematics&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50798828</guid>
-      <pubDate>Mon, 07 Dec 2026 18:46:09 GMT</pubDate>
+      <title>[Hacker News] (895pt) ナノ・バナナ 3</title>
+      <link>https://news.ycombinator.com/item?id=50810966</link>
+      <description>&lt;p&gt;&lt;strong&gt;ナノ・バナナ 3&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Nano Banana 3&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810966</guid>
+      <pubDate>Tue, 08 Dec 2026 17:03:55 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (515pt) Linux カーネル 4.11 以降では、特権のないユーザーが TCP ポートを乗っ取ることができる</title>
-      <link>https://news.ycombinator.com/item?id=50800677</link>
-      <description>&lt;p&gt;&lt;strong&gt;Linux カーネル 4.11 以降では、特権のないユーザーが TCP ポートを乗っ取ることができる&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Unprivileged users can hijack TCP ports on Linux kernels since 4.11&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50800677</guid>
-      <pubDate>Mon, 07 Dec 2026 21:06:26 GMT</pubDate>
+      <title>[Hacker News] (715pt) ドナルド・クヌースの講演「クロードと『コンピュータプログラミングの芸術』」について</title>
+      <link>https://news.ycombinator.com/item?id=50809071</link>
+      <description>&lt;p&gt;&lt;strong&gt;ドナルド・クヌースの講演「クロードと『コンピュータプログラミングの芸術』」について&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: On Donald Knuth’s lecture “Claude and The Art of Computer Programming”&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50809071</guid>
+      <pubDate>Tue, 08 Dec 2026 14:48:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (515pt) Ask HN：学ぶことは時間の無駄なのか？</title>
-      <link>https://news.ycombinator.com/item?id=50797973</link>
-      <description>&lt;p&gt;&lt;strong&gt;Ask HN：学ぶことは時間の無駄なのか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Ask HN: Is learning a waste of time?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50797973</guid>
-      <pubDate>Mon, 07 Dec 2026 17:37:36 GMT</pubDate>
+      <title>[Hacker News] (694pt) Ask HN：燃え尽きてしまいました</title>
+      <link>https://news.ycombinator.com/item?id=50808749</link>
+      <description>&lt;p&gt;&lt;strong&gt;Ask HN：燃え尽きてしまいました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Ask HN: I'm burned out&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50808749</guid>
+      <pubDate>Tue, 08 Dec 2026 14:25:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (506pt) 彼らは現場でバイブコーディングを行っている</title>
-      <link>https://news.ycombinator.com/item?id=50797510</link>
-      <description>&lt;p&gt;&lt;strong&gt;彼らは現場でバイブコーディングを行っている&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: They are vibecoding in the field&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50797510</guid>
-      <pubDate>Mon, 07 Dec 2026 17:00:54 GMT</pubDate>
+      <title>[Hacker News] (342pt) 2026年のAIの現状</title>
+      <link>https://news.ycombinator.com/item?id=50810899</link>
+      <description>&lt;p&gt;&lt;strong&gt;2026年のAIの現状&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: State of AI, 2026&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810899</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:16 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (318pt) Cohere Transcribe 2：オープンウェイト方式の音声認識</title>
-      <link>https://news.ycombinator.com/item?id=50799662</link>
-      <description>&lt;p&gt;&lt;strong&gt;Cohere Transcribe 2：オープンウェイト方式の音声認識&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Cohere Transcribe 2: Open-Weight Speech Recognition&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50799662</guid>
-      <pubDate>Mon, 07 Dec 2026 19:49:54 GMT</pubDate>
+      <title>[Hacker News] (315pt) ベガ</title>
+      <link>https://news.ycombinator.com/item?id=50813095</link>
+      <description>&lt;p&gt;&lt;strong&gt;ベガ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Vega&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50813095</guid>
+      <pubDate>Tue, 08 Dec 2026 19:19:10 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (220pt) 21年間放置されていたLinuxカーネルの脆弱性により、細工されたIPv6パケットを通じてファイアウォールを迂回できる</title>
-      <link>https://news.ycombinator.com/item?id=50800830</link>
-      <description>&lt;p&gt;&lt;strong&gt;21年間放置されていたLinuxカーネルの脆弱性により、細工されたIPv6パケットを通じてファイアウォールを迂回できる&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50800830</guid>
-      <pubDate>Mon, 07 Dec 2026 21:20:41 GMT</pubDate>
+      <title>[Hacker News] (271pt) ローカルでのLLM開発の時代が到来したのか？</title>
+      <link>https://news.ycombinator.com/item?id=50806994</link>
+      <description>&lt;p&gt;&lt;strong&gt;ローカルでのLLM開発の時代が到来したのか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Local LLM development is here?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50806994</guid>
+      <pubDate>Tue, 08 Dec 2026 11:43:29 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (162pt) オールステートのCEO：広範囲にわたるシステム障害は「必要だった」ものであり、「意図的に」行われたものだった</title>
-      <link>https://news.ycombinator.com/item?id=50803268</link>
-      <description>&lt;p&gt;&lt;strong&gt;オールステートのCEO：広範囲にわたるシステム障害は「必要だった」ものであり、「意図的に」行われたものだった&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50803268</guid>
-      <pubDate>Tue, 08 Dec 2026 01:43:08 GMT</pubDate>
+      <title>[Hacker News] (245pt) 数字で示された心の叫び：暗号研究におけるLLMの利用制限は良くない</title>
+      <link>https://news.ycombinator.com/item?id=50813672</link>
+      <description>&lt;p&gt;&lt;strong&gt;数字で示された心の叫び：暗号研究におけるLLMの利用制限は良くない&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50813672</guid>
+      <pubDate>Tue, 08 Dec 2026 19:57:30 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (111pt) ZoomのカスタムビデオコーデックにゼロデイRCEを発見</title>
-      <link>https://news.ycombinator.com/item?id=50803168</link>
-      <description>&lt;p&gt;&lt;strong&gt;ZoomのカスタムビデオコーデックにゼロデイRCEを発見&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Finding a zero-day RCE in Zoom's custom video codec&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50803168</guid>
-      <pubDate>Tue, 08 Dec 2026 01:32:55 GMT</pubDate>
+      <title>[Hacker News] (155pt) GameStop、ビットコインの保有分すべてを仕入れ価格を下回る価格で売却</title>
+      <link>https://news.ycombinator.com/item?id=50816784</link>
+      <description>&lt;p&gt;&lt;strong&gt;GameStop、ビットコインの保有分すべてを仕入れ価格を下回る価格で売却&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: GameStop exits its entire Bitcoin position at below purchase price&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50816784</guid>
+      <pubDate>Wed, 09 Dec 2026 00:32:14 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (70pt) ニューラル変形最適化アルゴリズム：布のシミュレーションのための学習型反復ソルバー</title>
-      <link>https://news.ycombinator.com/item?id=50803387</link>
-      <description>&lt;p&gt;&lt;strong&gt;ニューラル変形最適化アルゴリズム：布のシミュレーションのための学習型反復ソルバー&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Neural Deformable Optimizer: a learned iterative solver for cloth simulation&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50803387</guid>
-      <pubDate>Tue, 08 Dec 2026 02:03:23 GMT</pubDate>
+      <title>[Hacker News] (126pt) 新しい独学者たち</title>
+      <link>https://news.ycombinator.com/item?id=50804628</link>
+      <description>&lt;p&gt;&lt;strong&gt;新しい独学者たち&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The New Autodidacts&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50804628</guid>
+      <pubDate>Tue, 08 Dec 2026 05:33:10 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (31pt) レースゲームにとって、実在のコースは高すぎるものになりつつある</title>
-      <link>https://news.ycombinator.com/item?id=50767286</link>
-      <description>&lt;p&gt;&lt;strong&gt;レースゲームにとって、実在のコースは高すぎるものになりつつある&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Real Tracks Are Becoming Too Expensive for Racing Games&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50767286</guid>
-      <pubDate>Fri, 04 Dec 2026 21:40:33 GMT</pubDate>
+      <title>[Hacker News] (106pt) なぜ大手製薬会社は抗生物質から手を引いたのか？</title>
+      <link>https://news.ycombinator.com/item?id=50773150</link>
+      <description>&lt;p&gt;&lt;strong&gt;なぜ大手製薬会社は抗生物質から手を引いたのか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Why did big pharmaceutical companies abandon antibiotics?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50773150</guid>
+      <pubDate>Sat, 05 Dec 2026 13:10:58 GMT</pubDate>
     </item>
   </channel>
 </rss>
