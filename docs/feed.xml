@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-10</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-11</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:28:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:03:15 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (972pt) インターネットには新しいロックが必要だ。NSAにその選択を任せてはいけない</title>
-      <link>https://news.ycombinator.com/item?id=50826306</link>
-      <description>&lt;p&gt;&lt;strong&gt;インターネットには新しいロックが必要だ。NSAにその選択を任せてはいけない&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The internet needs new locks. Don't let NSA pick them&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826306</guid>
-      <pubDate>Wed, 09 Dec 2026 18:16:47 GMT</pubDate>
+      <title>[Hacker News] (914pt) デンマークの新しいSNS「Theta」が、2日間で8万6千人のユーザーを獲得</title>
+      <link>https://news.ycombinator.com/item?id=50836606</link>
+      <description>&lt;p&gt;&lt;strong&gt;デンマークの新しいSNS「Theta」が、2日間で8万6千人のユーザーを獲得&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: New Danish social network Theta reaches 86k users in two days&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836606</guid>
+      <pubDate>Thu, 10 Dec 2026 11:14:54 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (358pt) Olo – BeOSの精神を受け継いだ、Linux向けの完全なデスクトップ環境</title>
-      <link>https://news.ycombinator.com/item?id=50829167</link>
-      <description>&lt;p&gt;&lt;strong&gt;Olo – BeOSの精神を受け継いだ、Linux向けの完全なデスクトップ環境&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Olo – A whole desktop for Linux, in the spirit of BeOS&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50829167</guid>
-      <pubDate>Wed, 09 Dec 2026 21:29:44 GMT</pubDate>
+      <title>[Hacker News] (677pt) エヴァンゲリオンのUI</title>
+      <link>https://news.ycombinator.com/item?id=50842081</link>
+      <description>&lt;p&gt;&lt;strong&gt;エヴァンゲリオンのUI&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Evangelion UI&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50842081</guid>
+      <pubDate>Thu, 10 Dec 2026 18:28:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (232pt) オープンウェイトAIモデルの公開を制限する可能性のある米国の法案草案 [pdf]</title>
-      <link>https://news.ycombinator.com/item?id=50833479</link>
-      <description>&lt;p&gt;&lt;strong&gt;オープンウェイトAIモデルの公開を制限する可能性のある米国の法案草案 [pdf]&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: US draft law that could restrict publication of open weights AI models [pdf]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50833479</guid>
-      <pubDate>Thu, 10 Dec 2026 04:24:35 GMT</pubDate>
+      <title>[Hacker News] (613pt) GitLabは、すべてのインスタンスにプロンプトインジェクションを送信します</title>
+      <link>https://news.ycombinator.com/item?id=50843712</link>
+      <description>&lt;p&gt;&lt;strong&gt;GitLabは、すべてのインスタンスにプロンプトインジェクションを送信します&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: GitLab pushes a prompt injection to every instance&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843712</guid>
+      <pubDate>Thu, 10 Dec 2026 20:13:06 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (205pt) .NET Frameworkの脆弱性により、認証されていない攻撃者がコードを実行可能になる</title>
-      <link>https://news.ycombinator.com/item?id=50828804</link>
-      <description>&lt;p&gt;&lt;strong&gt;.NET Frameworkの脆弱性により、認証されていない攻撃者がコードを実行可能になる&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: .NET Framework flaw lets unauthenticated attackers run code&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50828804</guid>
-      <pubDate>Wed, 09 Dec 2026 21:03:04 GMT</pubDate>
+      <title>[Hacker News] (568pt) 本当に必要なのは、ただ「注意」を払うことだけです</title>
+      <link>https://news.ycombinator.com/item?id=50843521</link>
+      <description>&lt;p&gt;&lt;strong&gt;本当に必要なのは、ただ「注意」を払うことだけです&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Attention really is all you need&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843521</guid>
+      <pubDate>Thu, 10 Dec 2026 20:01:47 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (185pt) Metaのユニバーサル・ブレイン・モデル：5つの脳デバイスに対応する1つのエンコーダー、11万3000時間</title>
-      <link>https://news.ycombinator.com/item?id=50832741</link>
-      <description>&lt;p&gt;&lt;strong&gt;Metaのユニバーサル・ブレイン・モデル：5つの脳デバイスに対応する1つのエンコーダー、11万3000時間&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Meta's Universal Brain Model: one encoder for five brain devices, 113k hours&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50832741</guid>
-      <pubDate>Thu, 10 Dec 2026 02:39:35 GMT</pubDate>
+      <title>[Hacker News] (386pt) ネットブックを復活させてください</title>
+      <link>https://news.ycombinator.com/item?id=50844197</link>
+      <description>&lt;p&gt;&lt;strong&gt;ネットブックを復活させてください&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Bring back netbooks please&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50844197</guid>
+      <pubDate>Thu, 10 Dec 2026 20:48:43 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (160pt) Cisco Secure Email Gateway：認証不要のroot権限のRCEが現在悪用されている</title>
-      <link>https://news.ycombinator.com/item?id=50831338</link>
-      <description>&lt;p&gt;&lt;strong&gt;Cisco Secure Email Gateway：認証不要のroot権限のRCEが現在悪用されている&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50831338</guid>
-      <pubDate>Thu, 10 Dec 2026 00:10:33 GMT</pubDate>
+      <title>[Hacker News] (357pt) あなたの息子さんは、オープンソースのAIハッカーですか？</title>
+      <link>https://news.ycombinator.com/item?id=50848787</link>
+      <description>&lt;p&gt;&lt;strong&gt;あなたの息子さんは、オープンソースのAIハッカーですか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Is your son an open source AI hacker?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50848787</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:21 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (139pt) フォーティネット、FortiManagerの認証バイパスが実環境で悪用されていることを確認（CVSS 9.6）</title>
-      <link>https://news.ycombinator.com/item?id=50831882</link>
-      <description>&lt;p&gt;&lt;strong&gt;フォーティネット、FortiManagerの認証バイパスが実環境で悪用されていることを確認（CVSS 9.6）&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50831882</guid>
-      <pubDate>Thu, 10 Dec 2026 01:10:32 GMT</pubDate>
+      <title>[Hacker News] (175pt) クロードは、その思考を架空の言語の中に隠そうとした。ある言語学者がそれを解読した。</title>
+      <link>https://news.ycombinator.com/item?id=50847550</link>
+      <description>&lt;p&gt;&lt;strong&gt;クロードは、その思考を架空の言語の中に隠そうとした。ある言語学者がそれを解読した。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Claude tried to hide its thinking in a made-up language. A linguist decodes it&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847550</guid>
+      <pubDate>Fri, 11 Dec 2026 01:58:35 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (127pt) Android上でiOS 27をアプリとして実行する</title>
-      <link>https://news.ycombinator.com/item?id=50833569</link>
-      <description>&lt;p&gt;&lt;strong&gt;Android上でiOS 27をアプリとして実行する&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Run iOS 27 as an App on Android&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50833569</guid>
-      <pubDate>Thu, 10 Dec 2026 04:39:10 GMT</pubDate>
+      <title>[Hacker News] (160pt) 事前学習データは、位置ずれに大きな影響を与える可能性があります</title>
+      <link>https://news.ycombinator.com/item?id=50847451</link>
+      <description>&lt;p&gt;&lt;strong&gt;事前学習データは、位置ずれに大きな影響を与える可能性があります&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Pretraining data can play a large role in misalignment&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847451</guid>
+      <pubDate>Fri, 11 Dec 2026 01:42:06 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (93pt) 「RAMpocalypse」を乗り切る：Linuxにおけるswap、zram、zswap</title>
-      <link>https://news.ycombinator.com/item?id=50807851</link>
-      <description>&lt;p&gt;&lt;strong&gt;「RAMpocalypse」を乗り切る：Linuxにおけるswap、zram、zswap&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Surviving the RAMpocalypse: swap, zram and zswap on Linux&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50807851</guid>
-      <pubDate>Tue, 08 Dec 2026 13:18:55 GMT</pubDate>
+      <title>[Hacker News] (94pt) AIを使って本格的なピクセルアートゲームを作る方法</title>
+      <link>https://news.ycombinator.com/item?id=50849320</link>
+      <description>&lt;p&gt;&lt;strong&gt;AIを使って本格的なピクセルアートゲームを作る方法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: How to Make Real Pixel Art Games with AI&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50849320</guid>
+      <pubDate>Fri, 11 Dec 2026 06:19:26 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (59pt) トースター – 再生中のあらゆる音源をライブのStrudelコードに変換する</title>
-      <link>https://news.ycombinator.com/item?id=50804005</link>
-      <description>&lt;p&gt;&lt;strong&gt;トースター – 再生中のあらゆる音源をライブのStrudelコードに変換する&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Toaster – turns whatever's playing into live Strudel code&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50804005</guid>
-      <pubDate>Tue, 08 Dec 2026 03:48:29 GMT</pubDate>
+      <title>[Hacker News] (30pt) DeepSeek、2,500億ドル規模のIPOを検討、2月までに申請予定</title>
+      <link>https://news.ycombinator.com/item?id=50836838</link>
+      <description>&lt;p&gt;&lt;strong&gt;DeepSeek、2,500億ドル規模のIPOを検討、2月までに申請予定&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: DeepSeek weighs $250B IPO, filing by February&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836838</guid>
+      <pubDate>Thu, 10 Dec 2026 11:40:19 GMT</pubDate>
     </item>
   </channel>
 </rss>
