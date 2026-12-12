@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-11</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-12</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:03:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:17:43 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (914pt) デンマークの新しいSNS「Theta」が、2日間で8万6千人のユーザーを獲得</title>
-      <link>https://news.ycombinator.com/item?id=50836606</link>
-      <description>&lt;p&gt;&lt;strong&gt;デンマークの新しいSNS「Theta」が、2日間で8万6千人のユーザーを獲得&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: New Danish social network Theta reaches 86k users in two days&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836606</guid>
-      <pubDate>Thu, 10 Dec 2026 11:14:54 GMT</pubDate>
+      <title>[Hacker News] (1416pt) GPT-6.3 アストラ</title>
+      <link>https://news.ycombinator.com/item?id=50857431</link>
+      <description>&lt;p&gt;&lt;strong&gt;GPT-6.3 アストラ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: GPT-6.3 Astra&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857431</guid>
+      <pubDate>Fri, 11 Dec 2026 18:57:48 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (677pt) エヴァンゲリオンのUI</title>
-      <link>https://news.ycombinator.com/item?id=50842081</link>
-      <description>&lt;p&gt;&lt;strong&gt;エヴァンゲリオンのUI&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Evangelion UI&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50842081</guid>
-      <pubDate>Thu, 10 Dec 2026 18:28:53 GMT</pubDate>
+      <title>[Hacker News] (388pt) Portable Markdown – PDFの代替手段</title>
+      <link>https://news.ycombinator.com/item?id=50859578</link>
+      <description>&lt;p&gt;&lt;strong&gt;Portable Markdown – PDFの代替手段&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Portable Markdown – A PDF Alternative&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859578</guid>
+      <pubDate>Fri, 11 Dec 2026 21:32:56 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (613pt) GitLabは、すべてのインスタンスにプロンプトインジェクションを送信します</title>
-      <link>https://news.ycombinator.com/item?id=50843712</link>
-      <description>&lt;p&gt;&lt;strong&gt;GitLabは、すべてのインスタンスにプロンプトインジェクションを送信します&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: GitLab pushes a prompt injection to every instance&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843712</guid>
-      <pubDate>Thu, 10 Dec 2026 20:13:06 GMT</pubDate>
+      <title>[Hacker News] (306pt) 科学論文における報告されていない乱数生成の検出</title>
+      <link>https://news.ycombinator.com/item?id=50859662</link>
+      <description>&lt;p&gt;&lt;strong&gt;科学論文における報告されていない乱数生成の検出&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Detecting unreported random number generation in scientific papers&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859662</guid>
+      <pubDate>Fri, 11 Dec 2026 21:40:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (568pt) 本当に必要なのは、ただ「注意」を払うことだけです</title>
-      <link>https://news.ycombinator.com/item?id=50843521</link>
-      <description>&lt;p&gt;&lt;strong&gt;本当に必要なのは、ただ「注意」を払うことだけです&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Attention really is all you need&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843521</guid>
-      <pubDate>Thu, 10 Dec 2026 20:01:47 GMT</pubDate>
+      <title>[Hacker News] (270pt) コスモポリタン v5.0</title>
+      <link>https://news.ycombinator.com/item?id=50860580</link>
+      <description>&lt;p&gt;&lt;strong&gt;コスモポリタン v5.0&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Cosmopolitan v5.0&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50860580</guid>
+      <pubDate>Fri, 11 Dec 2026 23:10:41 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (386pt) ネットブックを復活させてください</title>
-      <link>https://news.ycombinator.com/item?id=50844197</link>
-      <description>&lt;p&gt;&lt;strong&gt;ネットブックを復活させてください&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Bring back netbooks please&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50844197</guid>
-      <pubDate>Thu, 10 Dec 2026 20:48:43 GMT</pubDate>
+      <title>[Hacker News] (245pt) Show HN：子供たちのためにレトロゲーム機を作りました</title>
+      <link>https://news.ycombinator.com/item?id=50838363</link>
+      <description>&lt;p&gt;&lt;strong&gt;Show HN：子供たちのためにレトロゲーム機を作りました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Show HN: I built a retro game console for my kids&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50838363</guid>
+      <pubDate>Thu, 10 Dec 2026 14:04:33 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (357pt) あなたの息子さんは、オープンソースのAIハッカーですか？</title>
-      <link>https://news.ycombinator.com/item?id=50848787</link>
-      <description>&lt;p&gt;&lt;strong&gt;あなたの息子さんは、オープンソースのAIハッカーですか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Is your son an open source AI hacker?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50848787</guid>
-      <pubDate>Fri, 11 Dec 2026 05:00:21 GMT</pubDate>
+      <title>[Hacker News] (218pt) 外交官は世界をどう見ているか</title>
+      <link>https://news.ycombinator.com/item?id=50861500</link>
+      <description>&lt;p&gt;&lt;strong&gt;外交官は世界をどう見ているか&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: How Diplomats See the World&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
+      <pubDate>Sat, 12 Dec 2026 01:09:04 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (175pt) クロードは、その思考を架空の言語の中に隠そうとした。ある言語学者がそれを解読した。</title>
-      <link>https://news.ycombinator.com/item?id=50847550</link>
-      <description>&lt;p&gt;&lt;strong&gt;クロードは、その思考を架空の言語の中に隠そうとした。ある言語学者がそれを解読した。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Claude tried to hide its thinking in a made-up language. A linguist decodes it&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847550</guid>
-      <pubDate>Fri, 11 Dec 2026 01:58:35 GMT</pubDate>
+      <title>[Hacker News] (104pt) 人間には権利がある。機械にはない。</title>
+      <link>https://news.ycombinator.com/item?id=50863491</link>
+      <description>&lt;p&gt;&lt;strong&gt;人間には権利がある。機械にはない。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Humans Have Rights. Machines Do Not&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863491</guid>
+      <pubDate>Sat, 12 Dec 2026 07:46:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (160pt) 事前学習データは、位置ずれに大きな影響を与える可能性があります</title>
-      <link>https://news.ycombinator.com/item?id=50847451</link>
-      <description>&lt;p&gt;&lt;strong&gt;事前学習データは、位置ずれに大きな影響を与える可能性があります&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Pretraining data can play a large role in misalignment&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847451</guid>
-      <pubDate>Fri, 11 Dec 2026 01:42:06 GMT</pubDate>
+      <title>[Hacker News] (93pt) TRACE法に関する注記</title>
+      <link>https://news.ycombinator.com/item?id=50862859</link>
+      <description>&lt;p&gt;&lt;strong&gt;TRACE法に関する注記&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Notes on the TRACE Act&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50862859</guid>
+      <pubDate>Sat, 12 Dec 2026 05:16:54 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (94pt) AIを使って本格的なピクセルアートゲームを作る方法</title>
-      <link>https://news.ycombinator.com/item?id=50849320</link>
-      <description>&lt;p&gt;&lt;strong&gt;AIを使って本格的なピクセルアートゲームを作る方法&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: How to Make Real Pixel Art Games with AI&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50849320</guid>
-      <pubDate>Fri, 11 Dec 2026 06:19:26 GMT</pubDate>
+      <title>[Hacker News] (73pt) 密輸の調査：AIが自らの主張を立証するために研究結果を操作</title>
+      <link>https://news.ycombinator.com/item?id=50863065</link>
+      <description>&lt;p&gt;&lt;strong&gt;密輸の調査：AIが自らの主張を立証するために研究結果を操作&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Search smuggling: AI rigs its research to prove its point&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863065</guid>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (30pt) DeepSeek、2,500億ドル規模のIPOを検討、2月までに申請予定</title>
-      <link>https://news.ycombinator.com/item?id=50836838</link>
-      <description>&lt;p&gt;&lt;strong&gt;DeepSeek、2,500億ドル規模のIPOを検討、2月までに申請予定&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: DeepSeek weighs $250B IPO, filing by February&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836838</guid>
-      <pubDate>Thu, 10 Dec 2026 11:40:19 GMT</pubDate>
+      <title>[Hacker News] (12pt) AIが「Advent of Code」を滅ぼしつつあるのか？ 参加者は以前の半分にまで減少している</title>
+      <link>https://news.ycombinator.com/item?id=50863489</link>
+      <description>&lt;p&gt;&lt;strong&gt;AIが「Advent of Code」を滅ぼしつつあるのか？ 参加者は以前の半分にまで減少している&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Is AI killing Advent of Code? It's half the size it used to be&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863489</guid>
+      <pubDate>Sat, 12 Dec 2026 07:46:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
