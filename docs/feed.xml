@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-12</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-13</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:17:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:25:53 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1416pt) GPT-6.3 アストラ</title>
-      <link>https://news.ycombinator.com/item?id=50857431</link>
-      <description>&lt;p&gt;&lt;strong&gt;GPT-6.3 アストラ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: GPT-6.3 Astra&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857431</guid>
-      <pubDate>Fri, 11 Dec 2026 18:57:48 GMT</pubDate>
+      <title>[Hacker News] (538pt) abc予想 [pdf]</title>
+      <link>https://news.ycombinator.com/item?id=50867875</link>
+      <description>&lt;p&gt;&lt;strong&gt;abc予想 [pdf]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The abc conjecture [pdf]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50867875</guid>
+      <pubDate>Sat, 12 Dec 2026 18:11:14 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (388pt) Portable Markdown – PDFの代替手段</title>
-      <link>https://news.ycombinator.com/item?id=50859578</link>
-      <description>&lt;p&gt;&lt;strong&gt;Portable Markdown – PDFの代替手段&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Portable Markdown – A PDF Alternative&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859578</guid>
-      <pubDate>Fri, 11 Dec 2026 21:32:56 GMT</pubDate>
+      <title>[Hacker News] (473pt) アルツハイマー病に関する論文の中で、再利用された画像を見つけました</title>
+      <link>https://news.ycombinator.com/item?id=50870018</link>
+      <description>&lt;p&gt;&lt;strong&gt;アルツハイマー病に関する論文の中で、再利用された画像を見つけました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: I found re-used images in Alzheimer's papers&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50870018</guid>
+      <pubDate>Sat, 12 Dec 2026 21:44:48 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (306pt) 科学論文における報告されていない乱数生成の検出</title>
-      <link>https://news.ycombinator.com/item?id=50859662</link>
-      <description>&lt;p&gt;&lt;strong&gt;科学論文における報告されていない乱数生成の検出&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Detecting unreported random number generation in scientific papers&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859662</guid>
-      <pubDate>Fri, 11 Dec 2026 21:40:53 GMT</pubDate>
+      <title>[Hacker News] (326pt) TableTop-Beamer：卓上ボードゲームのための雰囲気あふれるプロジェクションマッピング</title>
+      <link>https://news.ycombinator.com/item?id=50867196</link>
+      <description>&lt;p&gt;&lt;strong&gt;TableTop-Beamer：卓上ボードゲームのための雰囲気あふれるプロジェクションマッピング&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: TableTop-Beamer: Atmospheric projection mapping for tabletop board games&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50867196</guid>
+      <pubDate>Sat, 12 Dec 2026 17:02:50 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (270pt) コスモポリタン v5.0</title>
-      <link>https://news.ycombinator.com/item?id=50860580</link>
-      <description>&lt;p&gt;&lt;strong&gt;コスモポリタン v5.0&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Cosmopolitan v5.0&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50860580</guid>
-      <pubDate>Fri, 11 Dec 2026 23:10:41 GMT</pubDate>
+      <title>[Hacker News] (319pt) OpenAIによる「拡張リーマン予想」の証明が、リーンチェックを通過した</title>
+      <link>https://news.ycombinator.com/item?id=50870672</link>
+      <description>&lt;p&gt;&lt;strong&gt;OpenAIによる「拡張リーマン予想」の証明が、リーンチェックを通過した&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: OpenAI's proof of the Extended Riemann Hypothesis passes lean checks&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50870672</guid>
+      <pubDate>Sat, 12 Dec 2026 22:48:46 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (245pt) Show HN：子供たちのためにレトロゲーム機を作りました</title>
-      <link>https://news.ycombinator.com/item?id=50838363</link>
-      <description>&lt;p&gt;&lt;strong&gt;Show HN：子供たちのためにレトロゲーム機を作りました&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Show HN: I built a retro game console for my kids&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50838363</guid>
-      <pubDate>Thu, 10 Dec 2026 14:04:33 GMT</pubDate>
+      <title>[Hacker News] (246pt) 猫を撫でるシミュレーター</title>
+      <link>https://news.ycombinator.com/item?id=50869171</link>
+      <description>&lt;p&gt;&lt;strong&gt;猫を撫でるシミュレーター&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Cat Petting Simulator&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50869171</guid>
+      <pubDate>Sat, 12 Dec 2026 20:19:27 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (218pt) 外交官は世界をどう見ているか</title>
-      <link>https://news.ycombinator.com/item?id=50861500</link>
-      <description>&lt;p&gt;&lt;strong&gt;外交官は世界をどう見ているか&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: How Diplomats See the World&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
-      <pubDate>Sat, 12 Dec 2026 01:09:04 GMT</pubDate>
+      <title>[Hacker News] (152pt) PWAの導入が格段に簡単になりました</title>
+      <link>https://news.ycombinator.com/item?id=50871407</link>
+      <description>&lt;p&gt;&lt;strong&gt;PWAの導入が格段に簡単になりました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Installing PWA just became way easier&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50871407</guid>
+      <pubDate>Sun, 13 Dec 2026 00:21:40 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (104pt) 人間には権利がある。機械にはない。</title>
-      <link>https://news.ycombinator.com/item?id=50863491</link>
-      <description>&lt;p&gt;&lt;strong&gt;人間には権利がある。機械にはない。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Humans Have Rights. Machines Do Not&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863491</guid>
-      <pubDate>Sat, 12 Dec 2026 07:46:51 GMT</pubDate>
+      <title>[Hacker News] (67pt) S-Transistors、グラフェントランジスタのパイロットラインにおけるウェーハ歩留まりが99.86％に達したと報告</title>
+      <link>https://news.ycombinator.com/item?id=50871717</link>
+      <description>&lt;p&gt;&lt;strong&gt;S-Transistors、グラフェントランジスタのパイロットラインにおけるウェーハ歩留まりが99.86％に達したと報告&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50871717</guid>
+      <pubDate>Sun, 13 Dec 2026 01:03:29 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (93pt) TRACE法に関する注記</title>
-      <link>https://news.ycombinator.com/item?id=50862859</link>
-      <description>&lt;p&gt;&lt;strong&gt;TRACE法に関する注記&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Notes on the TRACE Act&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50862859</guid>
-      <pubDate>Sat, 12 Dec 2026 05:16:54 GMT</pubDate>
+      <title>[Hacker News] (57pt) コンパイル時にチェックされる、メモリセーフなCおよびC++</title>
+      <link>https://news.ycombinator.com/item?id=50873078</link>
+      <description>&lt;p&gt;&lt;strong&gt;コンパイル時にチェックされる、メモリセーフなCおよびC++&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Memory safe C and C++, checked at compile time&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50873078</guid>
+      <pubDate>Sun, 13 Dec 2026 05:21:47 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (73pt) 密輸の調査：AIが自らの主張を立証するために研究結果を操作</title>
-      <link>https://news.ycombinator.com/item?id=50863065</link>
-      <description>&lt;p&gt;&lt;strong&gt;密輸の調査：AIが自らの主張を立証するために研究結果を操作&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Search smuggling: AI rigs its research to prove its point&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863065</guid>
-      <pubDate>Sat, 12 Dec 2026 06:09:21 GMT</pubDate>
+      <title>[Hacker News] (48pt) 電磁的故障注入を用いたスマートホームデバイスのファームウェアの抽出</title>
+      <link>https://news.ycombinator.com/item?id=50872883</link>
+      <description>&lt;p&gt;&lt;strong&gt;電磁的故障注入を用いたスマートホームデバイスのファームウェアの抽出&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Extracting Smart Home Device Firmware with Electromagnetic Fault Injection&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50872883</guid>
+      <pubDate>Sun, 13 Dec 2026 04:34:55 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (12pt) AIが「Advent of Code」を滅ぼしつつあるのか？ 参加者は以前の半分にまで減少している</title>
-      <link>https://news.ycombinator.com/item?id=50863489</link>
-      <description>&lt;p&gt;&lt;strong&gt;AIが「Advent of Code」を滅ぼしつつあるのか？ 参加者は以前の半分にまで減少している&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Is AI killing Advent of Code? It's half the size it used to be&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863489</guid>
-      <pubDate>Sat, 12 Dec 2026 07:46:04 GMT</pubDate>
+      <title>[Hacker News] (44pt) パスポートのどこにP-256は記載されていますか？</title>
+      <link>https://news.ycombinator.com/item?id=50872367</link>
+      <description>&lt;p&gt;&lt;strong&gt;パスポートのどこにP-256は記載されていますか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Where does P-256 live in a passport?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50872367</guid>
+      <pubDate>Sun, 13 Dec 2026 02:51:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
