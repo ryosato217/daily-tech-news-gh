@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-17</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-18</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:55:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:46:29 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1079pt) 法案C-22の可決は、世代を超えた過ちである</title>
-      <link>https://news.ycombinator.com/item?id=50936183</link>
-      <description>&lt;p&gt;&lt;strong&gt;法案C-22の可決は、世代を超えた過ちである&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Bill C-22's passage is a generational mistake&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936183</guid>
-      <pubDate>Thu, 17 Dec 2026 14:24:52 GMT</pubDate>
+      <title>[Hacker News] (623pt) 「アンナのアーカイブ」トレント・スウォームの選別</title>
+      <link>https://news.ycombinator.com/item?id=50955002</link>
+      <description>&lt;p&gt;&lt;strong&gt;「アンナのアーカイブ」トレント・スウォームの選別&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Anna's Archive Torrent Swarm Triage&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955002</guid>
+      <pubDate>Fri, 18 Dec 2026 18:06:01 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (714pt) さよなら、Electron：RuneでのネイティブデスクトップおよびWebアプリ</title>
-      <link>https://news.ycombinator.com/item?id=50936753</link>
-      <description>&lt;p&gt;&lt;strong&gt;さよなら、Electron：RuneでのネイティブデスクトップおよびWebアプリ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Goodbye Electron: Native desktop and web on Rune&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936753</guid>
-      <pubDate>Thu, 17 Dec 2026 15:01:06 GMT</pubDate>
+      <title>[Hacker News] (492pt) ジェミニ・ヘリウム</title>
+      <link>https://news.ycombinator.com/item?id=50953587</link>
+      <description>&lt;p&gt;&lt;strong&gt;ジェミニ・ヘリウム&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Gemini Helium&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953587</guid>
+      <pubDate>Fri, 18 Dec 2026 16:33:12 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (602pt) ミストラル 5 ナノとフラッシュ</title>
-      <link>https://news.ycombinator.com/item?id=50940325</link>
-      <description>&lt;p&gt;&lt;strong&gt;ミストラル 5 ナノとフラッシュ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Mistral 5 Nano and Flash&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
-      <pubDate>Thu, 17 Dec 2026 18:33:57 GMT</pubDate>
+      <title>[Hacker News] (341pt) 全二重ビデオ対応のGPT‑Live‑1.2</title>
+      <link>https://news.ycombinator.com/item?id=50953208</link>
+      <description>&lt;p&gt;&lt;strong&gt;全二重ビデオ対応のGPT‑Live‑1.2&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: GPT‑Live‑1.2 with full-duplex video&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953208</guid>
+      <pubDate>Fri, 18 Dec 2026 16:04:39 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (382pt) クロードの予想</title>
-      <link>https://news.ycombinator.com/item?id=50938868</link>
-      <description>&lt;p&gt;&lt;strong&gt;クロードの予想&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Claude Conjectures&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50938868</guid>
-      <pubDate>Thu, 17 Dec 2026 17:05:34 GMT</pubDate>
+      <title>[Hacker News] (236pt) 英国の税務当局がハッキング被害に遭ったが、850万人にデータが盗まれたことを一切通知しなかった</title>
+      <link>https://news.ycombinator.com/item?id=50955223</link>
+      <description>&lt;p&gt;&lt;strong&gt;英国の税務当局がハッキング被害に遭ったが、850万人にデータが盗まれたことを一切通知しなかった&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: British tax agency was hacked and never told 8.5M people their data was stolen&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955223</guid>
+      <pubDate>Fri, 18 Dec 2026 18:20:59 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (193pt) 1Passwordの自動入力機能により、氏名、メールアドレス、およびカード番号の一部が流出した</title>
-      <link>https://news.ycombinator.com/item?id=50939439</link>
-      <description>&lt;p&gt;&lt;strong&gt;1Passwordの自動入力機能により、氏名、メールアドレス、およびカード番号の一部が流出した&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: 1Password autofill leaked name, email and partial card numbers&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50939439</guid>
-      <pubDate>Thu, 17 Dec 2026 17:43:42 GMT</pubDate>
+      <title>[Hacker News] (203pt) Libjpeg-Turboの将来</title>
+      <link>https://news.ycombinator.com/item?id=50951802</link>
+      <description>&lt;p&gt;&lt;strong&gt;Libjpeg-Turboの将来&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The Future of Libjpeg-Turbo&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50951802</guid>
+      <pubDate>Fri, 18 Dec 2026 14:18:32 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (186pt) Google検索では、検索結果が30件を超えるとログインが必須となるようになりました</title>
-      <link>https://news.ycombinator.com/item?id=50928360</link>
-      <description>&lt;p&gt;&lt;strong&gt;Google検索では、検索結果が30件を超えるとログインが必須となるようになりました&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Google Search now forcing login after 30 results&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50928360</guid>
-      <pubDate>Thu, 17 Dec 2026 00:17:40 GMT</pubDate>
+      <title>[Hacker News] (129pt) Swarmholler：アンナのアーカイブやその他の書籍・論文カタログをオフラインで検索する</title>
+      <link>https://news.ycombinator.com/item?id=50954980</link>
+      <description>&lt;p&gt;&lt;strong&gt;Swarmholler：アンナのアーカイブやその他の書籍・論文カタログをオフラインで検索する&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Swarmholler: Search Anna's Archive and other book and paper catalogs offline&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50954980</guid>
+      <pubDate>Fri, 18 Dec 2026 18:04:36 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (101pt) 9.6 Red HatのKeycloakにおけるCVEが現在、悪用されている</title>
-      <link>https://news.ycombinator.com/item?id=50942394</link>
-      <description>&lt;p&gt;&lt;strong&gt;9.6 Red HatのKeycloakにおけるCVEが現在、悪用されている&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: 9.6 CVE in RedHat's Keycloak actively being exploited&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50942394</guid>
-      <pubDate>Thu, 17 Dec 2026 20:44:55 GMT</pubDate>
+      <title>[Hacker News] (129pt) 新しいLiteRTアクセラレータで、デスクトップ版Gemma 4の動作を高速化</title>
+      <link>https://news.ycombinator.com/item?id=50952346</link>
+      <description>&lt;p&gt;&lt;strong&gt;新しいLiteRTアクセラレータで、デスクトップ版Gemma 4の動作を高速化&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Run Gemma 4 faster on desktop with new LiteRT accelerators&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50952346</guid>
+      <pubDate>Fri, 18 Dec 2026 14:57:47 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (65pt) 氷点付近で高圧ハイドライドにおける超伝導が確認された</title>
-      <link>https://news.ycombinator.com/item?id=50927911</link>
-      <description>&lt;p&gt;&lt;strong&gt;氷点付近で高圧ハイドライドにおける超伝導が確認された&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Superconductivity in high-pressure hydrides confirmed near the ice point&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50927911</guid>
-      <pubDate>Wed, 16 Dec 2026 23:36:45 GMT</pubDate>
+      <title>[Hacker News] (86pt) Show HN: Mistral 5 Nano (95B) 搭載の RTX 3090 1枚で 107.9 tok/s を記録 (chonk.cpp)</title>
+      <link>https://news.ycombinator.com/item?id=50956530</link>
+      <description>&lt;p&gt;&lt;strong&gt;Show HN: Mistral 5 Nano (95B) 搭載の RTX 3090 1枚で 107.9 tok/s を記録 (chonk.cpp)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50956530</guid>
+      <pubDate>Fri, 18 Dec 2026 19:57:18 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (64pt) Mojo v1.3.0</title>
-      <link>https://news.ycombinator.com/item?id=50940786</link>
-      <description>&lt;p&gt;&lt;strong&gt;Mojo v1.3.0&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Mojo v1.3.0&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940786</guid>
-      <pubDate>Thu, 17 Dec 2026 19:02:31 GMT</pubDate>
+      <title>[Hacker News] (50pt) CockroachDBの新バージョンはクローズドソースとなる予定です</title>
+      <link>https://news.ycombinator.com/item?id=50957123</link>
+      <description>&lt;p&gt;&lt;strong&gt;CockroachDBの新バージョンはクローズドソースとなる予定です&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: New versions of CockroachDB are going to be closed source&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957123</guid>
+      <pubDate>Fri, 18 Dec 2026 20:50:26 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (27pt) AI企業は、口に出さなかった部分を声に出して語った</title>
-      <link>https://news.ycombinator.com/item?id=50943084</link>
-      <description>&lt;p&gt;&lt;strong&gt;AI企業は、口に出さなかった部分を声に出して語った&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: AI companies said the quiet part out loud&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50943084</guid>
-      <pubDate>Thu, 17 Dec 2026 21:33:07 GMT</pubDate>
+      <title>[Hacker News] (44pt) Redis、GitHubのセキュリティ侵害を確認：乗っ取られたアカウントから署名キーが流出</title>
+      <link>https://news.ycombinator.com/item?id=50957204</link>
+      <description>&lt;p&gt;&lt;strong&gt;Redis、GitHubのセキュリティ侵害を確認：乗っ取られたアカウントから署名キーが流出&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957204</guid>
+      <pubDate>Fri, 18 Dec 2026 20:56:56 GMT</pubDate>
     </item>
   </channel>
 </rss>
