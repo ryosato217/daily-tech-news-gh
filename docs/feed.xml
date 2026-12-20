@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-19</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-20</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:04:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:21:01 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1500pt) Anthropicは、科学的自由に対する最大の脅威の一つになりつつある</title>
-      <link>https://news.ycombinator.com/item?id=50965083</link>
-      <description>&lt;p&gt;&lt;strong&gt;Anthropicは、科学的自由に対する最大の脅威の一つになりつつある&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Anthropic is becoming one of the greatest threats to scientific freedom&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50965083</guid>
-      <pubDate>Sat, 19 Dec 2026 14:06:24 GMT</pubDate>
+      <title>[Hacker News] (492pt) TypeScriptの新しいContent Mapper APIは画期的なものです</title>
+      <link>https://news.ycombinator.com/item?id=50974454</link>
+      <description>&lt;p&gt;&lt;strong&gt;TypeScriptの新しいContent Mapper APIは画期的なものです&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: TypeScript's new Content Mapper API is a big deal&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50974454</guid>
+      <pubDate>Sun, 20 Dec 2026 07:48:49 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (1296pt) MIT + NO CLAUDE ライセンス (MITNC-1.0)</title>
-      <link>https://news.ycombinator.com/item?id=50966598</link>
-      <description>&lt;p&gt;&lt;strong&gt;MIT + NO CLAUDE ライセンス (MITNC-1.0)&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: MIT + NO CLAUDE License (MITNC-1.0)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50966598</guid>
-      <pubDate>Sat, 19 Dec 2026 16:14:51 GMT</pubDate>
+      <title>[Hacker News] (370pt) Show HN：ウサギの穴に迷い込むためのウェブブラウザ</title>
+      <link>https://news.ycombinator.com/item?id=50975131</link>
+      <description>&lt;p&gt;&lt;strong&gt;Show HN：ウサギの穴に迷い込むためのウェブブラウザ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Show HN: A web browser for going down rabbit holes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50975131</guid>
+      <pubDate>Sun, 20 Dec 2026 09:50:06 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (956pt) Wixは私の.comドメインの移管料金を返金し、アカウントをロックした上で、今ではそのドメインの所有権を主張しています</title>
-      <link>https://news.ycombinator.com/item?id=50962809</link>
-      <description>&lt;p&gt;&lt;strong&gt;Wixは私の.comドメインの移管料金を返金し、アカウントをロックした上で、今ではそのドメインの所有権を主張しています&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Wix refunded my com domain transfer, locked my account, and now claims ownership&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50962809</guid>
-      <pubDate>Sat, 19 Dec 2026 08:04:59 GMT</pubDate>
+      <title>[Hacker News] (220pt) Mistral 5 アーキテクチャに関するメモ</title>
+      <link>https://news.ycombinator.com/item?id=50952276</link>
+      <description>&lt;p&gt;&lt;strong&gt;Mistral 5 アーキテクチャに関するメモ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Mistral 5 Architecture Notes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50952276</guid>
+      <pubDate>Fri, 18 Dec 2026 14:51:24 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (517pt) HNへの報告：Opus 5.5は「生物学に関連する」コードでは一切動作しない</title>
-      <link>https://news.ycombinator.com/item?id=50968353</link>
-      <description>&lt;p&gt;&lt;strong&gt;HNへの報告：Opus 5.5は「生物学に関連する」コードでは一切動作しない&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
-      <pubDate>Sat, 19 Dec 2026 18:29:30 GMT</pubDate>
+      <title>[Hacker News] (213pt) Ask HN：2027年について、皆さんはどのような予測をされていますか？</title>
+      <link>https://news.ycombinator.com/item?id=50977627</link>
+      <description>&lt;p&gt;&lt;strong&gt;Ask HN：2027年について、皆さんはどのような予測をされていますか？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Ask HN: What are your predictions for 2027?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50977627</guid>
+      <pubDate>Sun, 20 Dec 2026 15:06:01 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (144pt) 偽の就職面接が情報漏洩につながったことを受け、1PasswordがLinux端末の使用を中止へ</title>
-      <link>https://news.ycombinator.com/item?id=50965782</link>
-      <description>&lt;p&gt;&lt;strong&gt;偽の就職面接が情報漏洩につながったことを受け、1PasswordがLinux端末の使用を中止へ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: 1Password to stop using Linux devices after fake job interview led to breach&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50965782</guid>
-      <pubDate>Sat, 19 Dec 2026 15:15:45 GMT</pubDate>
+      <title>[Hacker News] (175pt) 3FS：高性能分散ファイルシステム</title>
+      <link>https://news.ycombinator.com/item?id=50979897</link>
+      <description>&lt;p&gt;&lt;strong&gt;3FS：高性能分散ファイルシステム&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: 3FS: High Performance Distributed Filesystem&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979897</guid>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (131pt) HNへのメッセージ：LinkedInはプレミアムプランを販売するために不正手段に訴えている</title>
-      <link>https://news.ycombinator.com/item?id=50968901</link>
-      <description>&lt;p&gt;&lt;strong&gt;HNへのメッセージ：LinkedInはプレミアムプランを販売するために不正手段に訴えている&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Tell HN: LinkedIn is resorting to fraud to sell premium&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968901</guid>
-      <pubDate>Sat, 19 Dec 2026 19:18:21 GMT</pubDate>
+      <title>[Hacker News] (86pt) 17年間も放置されていたmacOSのバグ</title>
+      <link>https://news.ycombinator.com/item?id=50979750</link>
+      <description>&lt;p&gt;&lt;strong&gt;17年間も放置されていたmacOSのバグ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: A 17 year old macOS bug&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979750</guid>
+      <pubDate>Sun, 20 Dec 2026 18:11:16 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (83pt) 見事なコンピュータチップをモチーフにしたディネ族の織物</title>
-      <link>https://news.ycombinator.com/item?id=50967977</link>
-      <description>&lt;p&gt;&lt;strong&gt;見事なコンピュータチップをモチーフにしたディネ族の織物&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Brilliant computer chip Diné weaving&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50967977</guid>
-      <pubDate>Sat, 19 Dec 2026 17:58:06 GMT</pubDate>
+      <title>[Hacker News] (65pt) みんなの「Gemini」チャットのタイトルがリアルタイムで表示されるようになった</title>
+      <link>https://news.ycombinator.com/item?id=50980867</link>
+      <description>&lt;p&gt;&lt;strong&gt;みんなの「Gemini」チャットのタイトルがリアルタイムで表示されるようになった&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: I Got a Live Feed of Everyone's Gemini Chat Titles&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50980867</guid>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (72pt) ローテク・ウェブリング・ディレクトリ</title>
-      <link>https://news.ycombinator.com/item?id=50966622</link>
-      <description>&lt;p&gt;&lt;strong&gt;ローテク・ウェブリング・ディレクトリ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Low Tech Webring Directory&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50966622</guid>
-      <pubDate>Sat, 19 Dec 2026 16:16:56 GMT</pubDate>
+      <title>[Hacker News] (59pt) Luxir：分析エンジンを搭載したオープンソースの全文検索、ベクトル検索、ファセット検索</title>
+      <link>https://news.ycombinator.com/item?id=50979538</link>
+      <description>&lt;p&gt;&lt;strong&gt;Luxir：分析エンジンを搭載したオープンソースの全文検索、ベクトル検索、ファセット検索&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Luxir: Open-source, Full-text, vector and faceted search with analytics engine&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979538</guid>
+      <pubDate>Sun, 20 Dec 2026 17:54:24 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (50pt) 「リーキー・アブストラクションの法則」（2002年）</title>
-      <link>https://news.ycombinator.com/item?id=50908720</link>
-      <description>&lt;p&gt;&lt;strong&gt;「リーキー・アブストラクションの法則」（2002年）&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The law of leaky abstractions (2002)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50908720</guid>
-      <pubDate>Tue, 15 Dec 2026 18:30:12 GMT</pubDate>
+      <title>[Hacker News] (35pt) 「ロード・チョーカー」：荷物の固定をより迅速かつ安全にするオーストラリア発の発明</title>
+      <link>https://news.ycombinator.com/item?id=50935846</link>
+      <description>&lt;p&gt;&lt;strong&gt;「ロード・チョーカー」：荷物の固定をより迅速かつ安全にするオーストラリア発の発明&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50935846</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:17 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (17pt) 視覚障害がある人にとって、コードはどのように見えるのか</title>
-      <link>https://news.ycombinator.com/item?id=50965110</link>
-      <description>&lt;p&gt;&lt;strong&gt;視覚障害がある人にとって、コードはどのように見えるのか&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: What code looks like when you're blind&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50965110</guid>
-      <pubDate>Sat, 19 Dec 2026 14:10:05 GMT</pubDate>
+      <title>[Hacker News] (35pt) 『ロードランナー 2099』（オンライン対戦・協力プレイ対応）</title>
+      <link>https://news.ycombinator.com/item?id=50979374</link>
+      <description>&lt;p&gt;&lt;strong&gt;『ロードランナー 2099』（オンライン対戦・協力プレイ対応）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Lode Runner 2099 (now with online vs/coop play)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979374</guid>
+      <pubDate>Sun, 20 Dec 2026 17:41:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
