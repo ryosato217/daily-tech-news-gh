@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-20</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-22</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:21:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:16:58 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (492pt) TypeScriptの新しいContent Mapper APIは画期的なものです</title>
-      <link>https://news.ycombinator.com/item?id=50974454</link>
-      <description>&lt;p&gt;&lt;strong&gt;TypeScriptの新しいContent Mapper APIは画期的なものです&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: TypeScript's new Content Mapper API is a big deal&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50974454</guid>
-      <pubDate>Sun, 20 Dec 2026 07:48:49 GMT</pubDate>
+      <title>[Hacker News] (901pt) 『オパス』第5巻第6篇と『ソネット』第5巻第6篇</title>
+      <link>https://news.ycombinator.com/item?id=50995718</link>
+      <description>&lt;p&gt;&lt;strong&gt;『オパス』第5巻第6篇と『ソネット』第5巻第6篇&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Opus 5.6 and Sonnet 5.6&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50995718</guid>
+      <pubDate>Mon, 21 Dec 2026 19:36:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (370pt) Show HN：ウサギの穴に迷い込むためのウェブブラウザ</title>
-      <link>https://news.ycombinator.com/item?id=50975131</link>
-      <description>&lt;p&gt;&lt;strong&gt;Show HN：ウサギの穴に迷い込むためのウェブブラウザ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Show HN: A web browser for going down rabbit holes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50975131</guid>
-      <pubDate>Sun, 20 Dec 2026 09:50:06 GMT</pubDate>
+      <title>[Hacker News] (649pt) Pi Roam</title>
+      <link>https://news.ycombinator.com/item?id=50993391</link>
+      <description>&lt;p&gt;&lt;strong&gt;Pi Roam&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Pi Roam&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50993391</guid>
+      <pubDate>Mon, 21 Dec 2026 17:05:56 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (220pt) Mistral 5 アーキテクチャに関するメモ</title>
-      <link>https://news.ycombinator.com/item?id=50952276</link>
-      <description>&lt;p&gt;&lt;strong&gt;Mistral 5 アーキテクチャに関するメモ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Mistral 5 Architecture Notes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50952276</guid>
-      <pubDate>Fri, 18 Dec 2026 14:51:24 GMT</pubDate>
+      <title>[Hacker News] (494pt) 購読を解約しないで、トレースをオープンソース化しましょう</title>
+      <link>https://news.ycombinator.com/item?id=50997088</link>
+      <description>&lt;p&gt;&lt;strong&gt;購読を解約しないで、トレースをオープンソース化しましょう&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Don't cancel your subscriptions, open-source your traces&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50997088</guid>
+      <pubDate>Mon, 21 Dec 2026 20:45:25 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (213pt) Ask HN：2027年について、皆さんはどのような予測をされていますか？</title>
-      <link>https://news.ycombinator.com/item?id=50977627</link>
-      <description>&lt;p&gt;&lt;strong&gt;Ask HN：2027年について、皆さんはどのような予測をされていますか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Ask HN: What are your predictions for 2027?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50977627</guid>
-      <pubDate>Sun, 20 Dec 2026 15:06:01 GMT</pubDate>
+      <title>[Hacker News] (337pt) AndroidおよびiOS版「Google Antigravity」</title>
+      <link>https://news.ycombinator.com/item?id=50994007</link>
+      <description>&lt;p&gt;&lt;strong&gt;AndroidおよびiOS版「Google Antigravity」&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Google Antigravity on Android and iOS&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50994007</guid>
+      <pubDate>Mon, 21 Dec 2026 17:48:14 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (175pt) 3FS：高性能分散ファイルシステム</title>
-      <link>https://news.ycombinator.com/item?id=50979897</link>
-      <description>&lt;p&gt;&lt;strong&gt;3FS：高性能分散ファイルシステム&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: 3FS: High Performance Distributed Filesystem&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979897</guid>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
+      <title>[Hacker News] (301pt) エージェントのログをアップロードして、オープンソースのLLM研究を加速させましょう</title>
+      <link>https://news.ycombinator.com/item?id=50996047</link>
+      <description>&lt;p&gt;&lt;strong&gt;エージェントのログをアップロードして、オープンソースのLLM研究を加速させましょう&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Upload your agent logs to accelerate open-source LLM research&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50996047</guid>
+      <pubDate>Mon, 21 Dec 2026 19:52:37 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (86pt) 17年間も放置されていたmacOSのバグ</title>
-      <link>https://news.ycombinator.com/item?id=50979750</link>
-      <description>&lt;p&gt;&lt;strong&gt;17年間も放置されていたmacOSのバグ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: A 17 year old macOS bug&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979750</guid>
-      <pubDate>Sun, 20 Dec 2026 18:11:16 GMT</pubDate>
+      <title>[Hacker News] (262pt) skills.sh に掲載されている 4k のマルウェアエージェントのスキルが、Windows 向けの情報窃取型マルウェアを配布する</title>
+      <link>https://news.ycombinator.com/item?id=50992330</link>
+      <description>&lt;p&gt;&lt;strong&gt;skills.sh に掲載されている 4k のマルウェアエージェントのスキルが、Windows 向けの情報窃取型マルウェアを配布する&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: 4k malicious agent skills on skills.sh deliver a Windows infostealer&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50992330</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (65pt) みんなの「Gemini」チャットのタイトルがリアルタイムで表示されるようになった</title>
-      <link>https://news.ycombinator.com/item?id=50980867</link>
-      <description>&lt;p&gt;&lt;strong&gt;みんなの「Gemini」チャットのタイトルがリアルタイムで表示されるようになった&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: I Got a Live Feed of Everyone's Gemini Chat Titles&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50980867</guid>
-      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
+      <title>[Hacker News] (185pt) Opus 5.6 ではトークナイザーを作成できません</title>
+      <link>https://news.ycombinator.com/item?id=50999227</link>
+      <description>&lt;p&gt;&lt;strong&gt;Opus 5.6 ではトークナイザーを作成できません&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Opus 5.6 can't write a tokenizer&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999227</guid>
+      <pubDate>Mon, 21 Dec 2026 23:34:20 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (59pt) Luxir：分析エンジンを搭載したオープンソースの全文検索、ベクトル検索、ファセット検索</title>
-      <link>https://news.ycombinator.com/item?id=50979538</link>
-      <description>&lt;p&gt;&lt;strong&gt;Luxir：分析エンジンを搭載したオープンソースの全文検索、ベクトル検索、ファセット検索&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Luxir: Open-source, Full-text, vector and faceted search with analytics engine&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979538</guid>
-      <pubDate>Sun, 20 Dec 2026 17:54:24 GMT</pubDate>
+      <title>[Hacker News] (170pt) ポルトガル最大の銀行、サイバー攻撃を受けウェブサイトとアプリを停止</title>
+      <link>https://news.ycombinator.com/item?id=50997270</link>
+      <description>&lt;p&gt;&lt;strong&gt;ポルトガル最大の銀行、サイバー攻撃を受けウェブサイトとアプリを停止&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Portugal's largest bank shuts website and app after cyberattack&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50997270</guid>
+      <pubDate>Mon, 21 Dec 2026 20:57:27 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (35pt) 「ロード・チョーカー」：荷物の固定をより迅速かつ安全にするオーストラリア発の発明</title>
-      <link>https://news.ycombinator.com/item?id=50935846</link>
-      <description>&lt;p&gt;&lt;strong&gt;「ロード・チョーカー」：荷物の固定をより迅速かつ安全にするオーストラリア発の発明&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50935846</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:17 GMT</pubDate>
+      <title>[Hacker News] (27pt) GameMakerチームからの最新情報</title>
+      <link>https://news.ycombinator.com/item?id=50999149</link>
+      <description>&lt;p&gt;&lt;strong&gt;GameMakerチームからの最新情報&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: An Update from the GameMaker Team&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999149</guid>
+      <pubDate>Mon, 21 Dec 2026 23:26:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (35pt) 『ロードランナー 2099』（オンライン対戦・協力プレイ対応）</title>
-      <link>https://news.ycombinator.com/item?id=50979374</link>
-      <description>&lt;p&gt;&lt;strong&gt;『ロードランナー 2099』（オンライン対戦・協力プレイ対応）&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Lode Runner 2099 (now with online vs/coop play)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50979374</guid>
-      <pubDate>Sun, 20 Dec 2026 17:41:43 GMT</pubDate>
+      <title>[Hacker News] (24pt) AIとオープンな暗号研究の将来に関するIACR理事会の声明</title>
+      <link>https://news.ycombinator.com/item?id=50998800</link>
+      <description>&lt;p&gt;&lt;strong&gt;AIとオープンな暗号研究の将来に関するIACR理事会の声明&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: IACR Board Statement on AI and the Future of Open Cryptographic Research&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50998800</guid>
+      <pubDate>Mon, 21 Dec 2026 22:56:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
