@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-22</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-23</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:53:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:44:34 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1159pt) ミストラル・ディスカバリー：科学者の手に委ねられた最先端のAI</title>
-      <link>https://news.ycombinator.com/item?id=51008586</link>
-      <description>&lt;p&gt;&lt;strong&gt;ミストラル・ディスカバリー：科学者の手に委ねられた最先端のAI&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Mistral Discovery: Frontier AI in the hands of scientists&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51008586</guid>
-      <pubDate>Tue, 22 Dec 2026 15:58:09 GMT</pubDate>
+      <title>[Hacker News] (790pt) シェルベティカ</title>
+      <link>https://news.ycombinator.com/item?id=51025885</link>
+      <description>&lt;p&gt;&lt;strong&gt;シェルベティカ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Shellvetica&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025885</guid>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (707pt) 宇宙船が捕獲された</title>
-      <link>https://news.ycombinator.com/item?id=51012156</link>
-      <description>&lt;p&gt;&lt;strong&gt;宇宙船が捕獲された&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Starship Caught&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012156</guid>
-      <pubDate>Tue, 22 Dec 2026 19:46:26 GMT</pubDate>
+      <title>[Hacker News] (281pt) Show HN：AI研究所とそのモデルに関するHN上の世論の動向を追跡</title>
+      <link>https://news.ycombinator.com/item?id=51026332</link>
+      <description>&lt;p&gt;&lt;strong&gt;Show HN：AI研究所とそのモデルに関するHN上の世論の動向を追跡&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Show HN: Tracking HN sentiment on AI labs and their models&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51026332</guid>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (683pt) Apple Silicon M1～M6 搭載の Linux</title>
-      <link>https://news.ycombinator.com/item?id=51006486</link>
-      <description>&lt;p&gt;&lt;strong&gt;Apple Silicon M1～M6 搭載の Linux&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Linux on Apple Silicon M1-M6&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51006486</guid>
-      <pubDate>Tue, 22 Dec 2026 13:38:26 GMT</pubDate>
+      <title>[Hacker News] (256pt) 通常のRustで、最適化されたCUDAを上回る</title>
+      <link>https://news.ycombinator.com/item?id=51025260</link>
+      <description>&lt;p&gt;&lt;strong&gt;通常のRustで、最適化されたCUDAを上回る&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Beating optimized CUDA with ordinary Rust&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025260</guid>
+      <pubDate>Wed, 23 Dec 2026 16:29:20 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (263pt) HNへの投稿：/newestで興味深い記事に「いいね」を</title>
-      <link>https://news.ycombinator.com/item?id=51008888</link>
-      <description>&lt;p&gt;&lt;strong&gt;HNへの投稿：/newestで興味深い記事に「いいね」を&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Tell HN: Upvote interesting stories on /newest&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51008888</guid>
-      <pubDate>Tue, 22 Dec 2026 16:16:01 GMT</pubDate>
+      <title>[Hacker News] (226pt) HNへのメッセージ：OpenAIも「Daybreak」があるにもかかわらず、モデルの性能を弱めている</title>
+      <link>https://news.ycombinator.com/item?id=51027707</link>
+      <description>&lt;p&gt;&lt;strong&gt;HNへのメッセージ：OpenAIも「Daybreak」があるにもかかわらず、モデルの性能を弱めている&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Tell HN: OpenAI is nerfing their models too, even with Daybreak&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51027707</guid>
+      <pubDate>Wed, 23 Dec 2026 19:26:21 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (235pt) OpenRouter、「Verified ZDR」を発表</title>
-      <link>https://news.ycombinator.com/item?id=51012951</link>
-      <description>&lt;p&gt;&lt;strong&gt;OpenRouter、「Verified ZDR」を発表&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: OpenRouter Introduces &quot;Verified ZDR&quot;&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012951</guid>
-      <pubDate>Tue, 22 Dec 2026 20:33:31 GMT</pubDate>
+      <title>[Hacker News] (138pt) 私たちはソフトウェアのシンギュラリティの時代を迎えようとしている</title>
+      <link>https://news.ycombinator.com/item?id=50999769</link>
+      <description>&lt;p&gt;&lt;strong&gt;私たちはソフトウェアのシンギュラリティの時代を迎えようとしている&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: We are entering the software singularity&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999769</guid>
+      <pubDate>Tue, 22 Dec 2026 00:22:44 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (212pt) Blood – プログラミング言語</title>
-      <link>https://news.ycombinator.com/item?id=51013015</link>
-      <description>&lt;p&gt;&lt;strong&gt;Blood – プログラミング言語&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Blood – Programming Language&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51013015</guid>
-      <pubDate>Tue, 22 Dec 2026 20:37:35 GMT</pubDate>
+      <title>[Hacker News] (96pt) 1980年代のクリスマスソングを再生する小さなチップのリバースエンジニアリング（2021年）</title>
+      <link>https://news.ycombinator.com/item?id=51028154</link>
+      <description>&lt;p&gt;&lt;strong&gt;1980年代のクリスマスソングを再生する小さなチップのリバースエンジニアリング（2021年）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028154</guid>
+      <pubDate>Wed, 23 Dec 2026 20:02:11 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (190pt) ニューヨーク州知事が、オープンウェブを脅かす法案に拒否権を行使</title>
-      <link>https://news.ycombinator.com/item?id=50998293</link>
-      <description>&lt;p&gt;&lt;strong&gt;ニューヨーク州知事が、オープンウェブを脅かす法案に拒否権を行使&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: New York governor vetoes threat to the open web&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50998293</guid>
-      <pubDate>Mon, 21 Dec 2026 22:11:36 GMT</pubDate>
+      <title>[Hacker News] (79pt) AIエージェント用サンドボックス：Firecracker 対 GVisor</title>
+      <link>https://news.ycombinator.com/item?id=51028083</link>
+      <description>&lt;p&gt;&lt;strong&gt;AIエージェント用サンドボックス：Firecracker 対 GVisor&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Firecracker vs. GVisor for AI Agent Sandboxes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028083</guid>
+      <pubDate>Wed, 23 Dec 2026 19:56:25 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (173pt) 私は、AI企業による支配を受けることに同意しません。</title>
-      <link>https://news.ycombinator.com/item?id=51011848</link>
-      <description>&lt;p&gt;&lt;strong&gt;私は、AI企業による支配を受けることに同意しません。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: I do not consent to be governed by AI corporations&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51011848</guid>
-      <pubDate>Tue, 22 Dec 2026 19:28:08 GMT</pubDate>
+      <title>[Hacker News] (74pt) 『Paged Out』第10号 [pdf]</title>
+      <link>https://news.ycombinator.com/item?id=51028780</link>
+      <description>&lt;p&gt;&lt;strong&gt;『Paged Out』第10号 [pdf]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Paged Out Issue #10 [pdf]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028780</guid>
+      <pubDate>Wed, 23 Dec 2026 20:57:30 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (136pt) GoogleはGeminiを再び最先端へと導いた</title>
-      <link>https://news.ycombinator.com/item?id=51012173</link>
-      <description>&lt;p&gt;&lt;strong&gt;GoogleはGeminiを再び最先端へと導いた&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Google got Gemini back to the frontier&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012173</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:35 GMT</pubDate>
+      <title>[Hacker News] (28pt) 運動は男性の心房細動を引き起こさない</title>
+      <link>https://news.ycombinator.com/item?id=51028871</link>
+      <description>&lt;p&gt;&lt;strong&gt;運動は男性の心房細動を引き起こさない&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Exercise does not cause Atrial Fibrillation in men&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028871</guid>
+      <pubDate>Wed, 23 Dec 2026 21:04:41 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (110pt) Anthropicの「Crypto-Notes」</title>
-      <link>https://news.ycombinator.com/item?id=51012335</link>
-      <description>&lt;p&gt;&lt;strong&gt;Anthropicの「Crypto-Notes」&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Anthropic's Crypto-Notes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012335</guid>
-      <pubDate>Tue, 22 Dec 2026 19:56:29 GMT</pubDate>
+      <title>[Hacker News] (23pt) 工学における複雑性</title>
+      <link>https://news.ycombinator.com/item?id=51028620</link>
+      <description>&lt;p&gt;&lt;strong&gt;工学における複雑性&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Perplexity for Engineering&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028620</guid>
+      <pubDate>Wed, 23 Dec 2026 20:41:53 GMT</pubDate>
     </item>
   </channel>
 </rss>
