@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-23</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-24</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:44:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:38:49 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (790pt) シェルベティカ</title>
-      <link>https://news.ycombinator.com/item?id=51025885</link>
-      <description>&lt;p&gt;&lt;strong&gt;シェルベティカ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Shellvetica&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025885</guid>
-      <pubDate>Wed, 23 Dec 2026 17:13:48 GMT</pubDate>
+      <title>[Hacker News] (705pt) オープンソースAIの支持者たちが、ワシントンでの戦いに備えて組織化を進めている</title>
+      <link>https://news.ycombinator.com/item?id=51027595</link>
+      <description>&lt;p&gt;&lt;strong&gt;オープンソースAIの支持者たちが、ワシントンでの戦いに備えて組織化を進めている&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Open-source AI backers are organizing for a Washington fight&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51027595</guid>
+      <pubDate>Wed, 23 Dec 2026 19:17:45 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (281pt) Show HN：AI研究所とそのモデルに関するHN上の世論の動向を追跡</title>
-      <link>https://news.ycombinator.com/item?id=51026332</link>
-      <description>&lt;p&gt;&lt;strong&gt;Show HN：AI研究所とそのモデルに関するHN上の世論の動向を追跡&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Show HN: Tracking HN sentiment on AI labs and their models&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51026332</guid>
-      <pubDate>Wed, 23 Dec 2026 17:46:50 GMT</pubDate>
+      <title>[Hacker News] (588pt) オランダの裁判所、Metaに対しオランダ国内でのスマートグラスの販売停止を命じる</title>
+      <link>https://news.ycombinator.com/item?id=51036098</link>
+      <description>&lt;p&gt;&lt;strong&gt;オランダの裁判所、Metaに対しオランダ国内でのスマートグラスの販売停止を命じる&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Dutch court orders Meta to halt sales of smart glasses in the Netherlands&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51036098</guid>
+      <pubDate>Thu, 24 Dec 2026 11:23:22 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (256pt) 通常のRustで、最適化されたCUDAを上回る</title>
-      <link>https://news.ycombinator.com/item?id=51025260</link>
-      <description>&lt;p&gt;&lt;strong&gt;通常のRustで、最適化されたCUDAを上回る&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Beating optimized CUDA with ordinary Rust&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025260</guid>
-      <pubDate>Wed, 23 Dec 2026 16:29:20 GMT</pubDate>
+      <title>[Hacker News] (421pt) Open Models の始め方</title>
+      <link>https://news.ycombinator.com/item?id=50991550</link>
+      <description>&lt;p&gt;&lt;strong&gt;Open Models の始め方&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Getting Started with Open Models&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50991550</guid>
+      <pubDate>Mon, 21 Dec 2026 14:59:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (226pt) HNへのメッセージ：OpenAIも「Daybreak」があるにもかかわらず、モデルの性能を弱めている</title>
-      <link>https://news.ycombinator.com/item?id=51027707</link>
-      <description>&lt;p&gt;&lt;strong&gt;HNへのメッセージ：OpenAIも「Daybreak」があるにもかかわらず、モデルの性能を弱めている&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Tell HN: OpenAI is nerfing their models too, even with Daybreak&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51027707</guid>
-      <pubDate>Wed, 23 Dec 2026 19:26:21 GMT</pubDate>
+      <title>[Hacker News] (364pt) AMD RDNA3 GPU用のMetalドライバーを搭載したArmベースのHackintosh</title>
+      <link>https://news.ycombinator.com/item?id=51039008</link>
+      <description>&lt;p&gt;&lt;strong&gt;AMD RDNA3 GPU用のMetalドライバーを搭載したArmベースのHackintosh&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51039008</guid>
+      <pubDate>Thu, 24 Dec 2026 15:42:51 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (138pt) 私たちはソフトウェアのシンギュラリティの時代を迎えようとしている</title>
-      <link>https://news.ycombinator.com/item?id=50999769</link>
-      <description>&lt;p&gt;&lt;strong&gt;私たちはソフトウェアのシンギュラリティの時代を迎えようとしている&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: We are entering the software singularity&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999769</guid>
-      <pubDate>Tue, 22 Dec 2026 00:22:44 GMT</pubDate>
+      <title>[Hacker News] (354pt) OpenAI Codexは現在、MIDI、楽譜、コードを用いたオリジナル楽曲の作成を拒否するようになった</title>
+      <link>https://news.ycombinator.com/item?id=51042083</link>
+      <description>&lt;p&gt;&lt;strong&gt;OpenAI Codexは現在、MIDI、楽譜、コードを用いたオリジナル楽曲の作成を拒否するようになった&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: OpenAI Codex now refuses to compose original music via MIDI, notation, and code&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51042083</guid>
+      <pubDate>Thu, 24 Dec 2026 20:02:13 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (96pt) 1980年代のクリスマスソングを再生する小さなチップのリバースエンジニアリング（2021年）</title>
-      <link>https://news.ycombinator.com/item?id=51028154</link>
-      <description>&lt;p&gt;&lt;strong&gt;1980年代のクリスマスソングを再生する小さなチップのリバースエンジニアリング（2021年）&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028154</guid>
-      <pubDate>Wed, 23 Dec 2026 20:02:11 GMT</pubDate>
+      <title>[Hacker News] (148pt) メキシコのCIA支局：JFK暗殺記録に残る最後の秘密</title>
+      <link>https://news.ycombinator.com/item?id=51040075</link>
+      <description>&lt;p&gt;&lt;strong&gt;メキシコのCIA支局：JFK暗殺記録に残る最後の秘密&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The CIA Station in Mexico: The Last JFK Assassination Records Secrets&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51040075</guid>
+      <pubDate>Thu, 24 Dec 2026 17:05:01 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (79pt) AIエージェント用サンドボックス：Firecracker 対 GVisor</title>
-      <link>https://news.ycombinator.com/item?id=51028083</link>
-      <description>&lt;p&gt;&lt;strong&gt;AIエージェント用サンドボックス：Firecracker 対 GVisor&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Firecracker vs. GVisor for AI Agent Sandboxes&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028083</guid>
-      <pubDate>Wed, 23 Dec 2026 19:56:25 GMT</pubDate>
+      <title>[Hacker News] (122pt) 2025年12月以降、アップストリームのanacronにバックドアが存在</title>
+      <link>https://news.ycombinator.com/item?id=51041924</link>
+      <description>&lt;p&gt;&lt;strong&gt;2025年12月以降、アップストリームのanacronにバックドアが存在&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Backdoor in upstream anacron since Dec 2025&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51041924</guid>
+      <pubDate>Thu, 24 Dec 2026 19:48:05 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (74pt) 『Paged Out』第10号 [pdf]</title>
-      <link>https://news.ycombinator.com/item?id=51028780</link>
-      <description>&lt;p&gt;&lt;strong&gt;『Paged Out』第10号 [pdf]&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Paged Out Issue #10 [pdf]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028780</guid>
-      <pubDate>Wed, 23 Dec 2026 20:57:30 GMT</pubDate>
+      <title>[Hacker News] (79pt) HNへ：メリークリスマス</title>
+      <link>https://news.ycombinator.com/item?id=51042923</link>
+      <description>&lt;p&gt;&lt;strong&gt;HNへ：メリークリスマス&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Tell HN: Merry Christmas&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51042923</guid>
+      <pubDate>Thu, 24 Dec 2026 21:21:53 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (28pt) 運動は男性の心房細動を引き起こさない</title>
-      <link>https://news.ycombinator.com/item?id=51028871</link>
-      <description>&lt;p&gt;&lt;strong&gt;運動は男性の心房細動を引き起こさない&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Exercise does not cause Atrial Fibrillation in men&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028871</guid>
-      <pubDate>Wed, 23 Dec 2026 21:04:41 GMT</pubDate>
+      <title>[Hacker News] (55pt) Rocはsans-ioです</title>
+      <link>https://news.ycombinator.com/item?id=51042528</link>
+      <description>&lt;p&gt;&lt;strong&gt;Rocはsans-ioです&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Roc is sans-io&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51042528</guid>
+      <pubDate>Thu, 24 Dec 2026 20:40:16 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (23pt) 工学における複雑性</title>
-      <link>https://news.ycombinator.com/item?id=51028620</link>
-      <description>&lt;p&gt;&lt;strong&gt;工学における複雑性&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Perplexity for Engineering&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028620</guid>
-      <pubDate>Wed, 23 Dec 2026 20:41:53 GMT</pubDate>
+      <title>[Hacker News] (39pt) Anthropicは265.62ドルを受け取った後、48時間後に私のアカウントを凍結し、いかなる返金も拒否した [pdf]</title>
+      <link>https://news.ycombinator.com/item?id=51043481</link>
+      <description>&lt;p&gt;&lt;strong&gt;Anthropicは265.62ドルを受け取った後、48時間後に私のアカウントを凍結し、いかなる返金も拒否した [pdf]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51043481</guid>
+      <pubDate>Thu, 24 Dec 2026 22:16:21 GMT</pubDate>
     </item>
   </channel>
 </rss>
