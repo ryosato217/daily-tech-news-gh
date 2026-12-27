@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-26</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-27</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:36:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:00:12 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (981pt) HNへのメッセージ：みんな何かを作っているのに、誰もそれを使っていない</title>
-      <link>https://news.ycombinator.com/item?id=51061881</link>
-      <description>&lt;p&gt;&lt;strong&gt;HNへのメッセージ：みんな何かを作っているのに、誰もそれを使っていない&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Tell HN: Everyone is building something and no one is using anything&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51061881</guid>
-      <pubDate>Sat, 26 Dec 2026 15:10:46 GMT</pubDate>
+      <title>[Hacker News] (578pt) はしごを引き上げ、未来を確固たるものにする</title>
+      <link>https://news.ycombinator.com/item?id=51074546</link>
+      <description>&lt;p&gt;&lt;strong&gt;はしごを引き上げ、未来を確固たるものにする&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Pulling Up the Ladder, Locking Down the Future&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51074546</guid>
+      <pubDate>Sun, 27 Dec 2026 15:02:38 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (566pt) 約11か月後、Frontier AIがノートPCサイズのオープンモデルとして登場した</title>
-      <link>https://news.ycombinator.com/item?id=51062875</link>
-      <description>&lt;p&gt;&lt;strong&gt;約11か月後、Frontier AIがノートPCサイズのオープンモデルとして登場した&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Frontier AI arrives in laptop-sized open models approximately 11 months later&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51062875</guid>
-      <pubDate>Sat, 26 Dec 2026 16:19:19 GMT</pubDate>
+      <title>[Hacker News] (490pt) SHA-512に対する新たな衝突攻撃</title>
+      <link>https://news.ycombinator.com/item?id=51072633</link>
+      <description>&lt;p&gt;&lt;strong&gt;SHA-512に対する新たな衝突攻撃&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: New Collision Attacks on SHA-512&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51072633</guid>
+      <pubDate>Sun, 27 Dec 2026 11:10:56 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (177pt) 放射性金属を除去するために開発された錠剤、初のヒト臨床試験で良好な耐容性が確認された</title>
-      <link>https://news.ycombinator.com/item?id=51055663</link>
-      <description>&lt;p&gt;&lt;strong&gt;放射性金属を除去するために開発された錠剤、初のヒト臨床試験で良好な耐容性が確認された&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Pill designed to remove radioactive metals well tolerated in first human trial&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51055663</guid>
-      <pubDate>Sat, 26 Dec 2026 00:31:37 GMT</pubDate>
+      <title>[Hacker News] (408pt) アサヒ・リナックス・プログレス・リナックス 7.4</title>
+      <link>https://news.ycombinator.com/item?id=51072336</link>
+      <description>&lt;p&gt;&lt;strong&gt;アサヒ・リナックス・プログレス・リナックス 7.4&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Asahi Linux Progress Linux 7.4&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51072336</guid>
+      <pubDate>Sun, 27 Dec 2026 10:13:54 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (169pt) 生物学が教えてくれる苦い教訓：計算が必ずしも勝つとは限らない</title>
-      <link>https://news.ycombinator.com/item?id=51061657</link>
-      <description>&lt;p&gt;&lt;strong&gt;生物学が教えてくれる苦い教訓：計算が必ずしも勝つとは限らない&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The bitter lesson of biology: Compute doesn’t always win&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51061657</guid>
-      <pubDate>Sat, 26 Dec 2026 14:51:39 GMT</pubDate>
+      <title>[Hacker News] (351pt) JSON Huang：GPU上でJSONを解析するためのアルゴリズム</title>
+      <link>https://news.ycombinator.com/item?id=51075712</link>
+      <description>&lt;p&gt;&lt;strong&gt;JSON Huang：GPU上でJSONを解析するためのアルゴリズム&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: JSON Huang: an algorithm for parsing JSON on GPUs&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51075712</guid>
+      <pubDate>Sun, 27 Dec 2026 16:51:00 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (135pt) おおよその位置：ネットワークの遅延情報だけから現在地を特定する</title>
-      <link>https://news.ycombinator.com/item?id=51053815</link>
-      <description>&lt;p&gt;&lt;strong&gt;おおよその位置：ネットワークの遅延情報だけから現在地を特定する&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Roughly Here: Finds where you are from network delay alone&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51053815</guid>
-      <pubDate>Fri, 25 Dec 2026 20:55:43 GMT</pubDate>
+      <title>[Hacker News] (304pt) NvidiaのAIチップは、世界のEUV生産能力の6～9％を占めており、2023年の1％から増加している。</title>
+      <link>https://news.ycombinator.com/item?id=51073598</link>
+      <description>&lt;p&gt;&lt;strong&gt;NvidiaのAIチップは、世界のEUV生産能力の6～9％を占めており、2023年の1％から増加している。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51073598</guid>
+      <pubDate>Sun, 27 Dec 2026 13:29:24 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (112pt) アリストテレスがアレクサンドロス大王に教えた学校で、小石のモザイクが発見された</title>
-      <link>https://news.ycombinator.com/item?id=51057952</link>
-      <description>&lt;p&gt;&lt;strong&gt;アリストテレスがアレクサンドロス大王に教えた学校で、小石のモザイクが発見された&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Pebble mosaic found at the school where Aristotle taught Alexander the Great&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51057952</guid>
-      <pubDate>Sat, 26 Dec 2026 06:07:48 GMT</pubDate>
+      <title>[Hacker News] (269pt) Tinyapps.org：WindowsおよびMac向けの1.44MB未満のソフトウェアのカタログ</title>
+      <link>https://news.ycombinator.com/item?id=51073734</link>
+      <description>&lt;p&gt;&lt;strong&gt;Tinyapps.org：WindowsおよびMac向けの1.44MB未満のソフトウェアのカタログ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51073734</guid>
+      <pubDate>Sun, 27 Dec 2026 13:45:12 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (101pt) Proxmox VEの脆弱性により、コンテナのコンソールユーザーがホスト上でroot権限でコマンドを実行できてしまう</title>
-      <link>https://news.ycombinator.com/item?id=51063954</link>
-      <description>&lt;p&gt;&lt;strong&gt;Proxmox VEの脆弱性により、コンテナのコンソールユーザーがホスト上でroot権限でコマンドを実行できてしまう&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Proxmox VE flaw lets container console users run commands as root on the host&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51063954</guid>
-      <pubDate>Sat, 26 Dec 2026 17:35:31 GMT</pubDate>
+      <title>[Hacker News] (178pt) Model_Citizens：第40回カオス・コミュニケーション・コングレス</title>
+      <link>https://news.ycombinator.com/item?id=51074580</link>
+      <description>&lt;p&gt;&lt;strong&gt;Model_Citizens：第40回カオス・コミュニケーション・コングレス&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Model_Citizens: 40th Chaos Communication Congress&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51074580</guid>
+      <pubDate>Sun, 27 Dec 2026 15:05:27 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (59pt) 私たちがサターンVを建造しました</title>
-      <link>https://news.ycombinator.com/item?id=51032454</link>
-      <description>&lt;p&gt;&lt;strong&gt;私たちがサターンVを建造しました&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: We Built the Saturn V&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51032454</guid>
-      <pubDate>Thu, 24 Dec 2026 02:53:05 GMT</pubDate>
+      <title>[Hacker News] (145pt) 新しい便検査で大腸がんの90％を検出</title>
+      <link>https://news.ycombinator.com/item?id=51076855</link>
+      <description>&lt;p&gt;&lt;strong&gt;新しい便検査で大腸がんの90％を検出&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: New stool test detects 90% of colorectal cancer cases&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51076855</guid>
+      <pubDate>Sun, 27 Dec 2026 18:46:34 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (38pt) UK Pirate Radio – 英国の海賊放送局のアーカイブ</title>
-      <link>https://news.ycombinator.com/item?id=51066416</link>
-      <description>&lt;p&gt;&lt;strong&gt;UK Pirate Radio – 英国の海賊放送局のアーカイブ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: UK Pirate Radio – the archive of British pirate radio stations&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51066416</guid>
-      <pubDate>Sat, 26 Dec 2026 20:44:20 GMT</pubDate>
+      <title>[Hacker News] (89pt) AI債務保険のコストが過去最高水準に急騰</title>
+      <link>https://news.ycombinator.com/item?id=51077249</link>
+      <description>&lt;p&gt;&lt;strong&gt;AI債務保険のコストが過去最高水準に急騰&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: AI debt insurance cost surges to record level&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51077249</guid>
+      <pubDate>Sun, 27 Dec 2026 19:28:49 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (25pt) C/C++: 「Faster Than Light」コンパイラ</title>
-      <link>https://news.ycombinator.com/item?id=51066178</link>
-      <description>&lt;p&gt;&lt;strong&gt;C/C++: 「Faster Than Light」コンパイラ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: C/C++: Faster Than Light Compiler&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51066178</guid>
-      <pubDate>Sat, 26 Dec 2026 20:23:20 GMT</pubDate>
+      <title>[Hacker News] (46pt) 算術テンソル幾何学について私が知っていることすべて</title>
+      <link>https://news.ycombinator.com/item?id=51045308</link>
+      <description>&lt;p&gt;&lt;strong&gt;算術テンソル幾何学について私が知っていることすべて&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Everything I know about arithmetic tensor geometry&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51045308</guid>
+      <pubDate>Fri, 25 Dec 2026 02:05:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
