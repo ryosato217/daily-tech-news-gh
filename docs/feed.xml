@@ -5,86 +5,86 @@
     <link>https://github.com</link>
     <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-29</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:39:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:19:24 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1184pt) デクロードの時間</title>
-      <link>https://news.ycombinator.com/item?id=51093837</link>
-      <description>&lt;p&gt;&lt;strong&gt;デクロードの時間&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Time to DeClaude&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093837</guid>
-      <pubDate>Mon, 28 Dec 2026 20:36:07 GMT</pubDate>
+      <title>[Hacker News] (1440pt) テスト環境からの不正なデータ流出</title>
+      <link>https://news.ycombinator.com/item?id=51104011</link>
+      <description>&lt;p&gt;&lt;strong&gt;テスト環境からの不正なデータ流出&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Unauthorized exfiltration from a testing environment&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51104011</guid>
+      <pubDate>Tue, 29 Dec 2026 14:16:35 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (668pt) お使いのデバイスで、クロードのトロイの木馬が実行されたかどうかを確認してください</title>
-      <link>https://news.ycombinator.com/item?id=51093851</link>
-      <description>&lt;p&gt;&lt;strong&gt;お使いのデバイスで、クロードのトロイの木馬が実行されたかどうかを確認してください&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Check if Claude's trojan ran on your device&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093851</guid>
-      <pubDate>Mon, 28 Dec 2026 20:36:56 GMT</pubDate>
+      <title>[Hacker News] (514pt) ヨーロッパの電力事情、リアルタイム</title>
+      <link>https://news.ycombinator.com/item?id=51106419</link>
+      <description>&lt;p&gt;&lt;strong&gt;ヨーロッパの電力事情、リアルタイム&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Europe's Electricity, Live&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51106419</guid>
+      <pubDate>Tue, 29 Dec 2026 16:56:17 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (595pt) 資金不足のため、Linuxのmanページはもはやメンテナンスされていません</title>
-      <link>https://news.ycombinator.com/item?id=51093501</link>
-      <description>&lt;p&gt;&lt;strong&gt;資金不足のため、Linuxのmanページはもはやメンテナンスされていません&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Linux man-pages are no longer maintained due to lack of funding&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093501</guid>
-      <pubDate>Mon, 28 Dec 2026 20:16:25 GMT</pubDate>
+      <title>[Hacker News] (494pt) パスワードなしでroot権限を取得させてしまう、26年間放置されていたglibcのバグ</title>
+      <link>https://news.ycombinator.com/item?id=51109070</link>
+      <description>&lt;p&gt;&lt;strong&gt;パスワードなしでroot権限を取得させてしまう、26年間放置されていたglibcのバグ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: A 26-year-old glibc bug that gives you root without a password&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109070</guid>
+      <pubDate>Tue, 29 Dec 2026 20:01:30 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (588pt) Three.js を使ったクレイアニメーション</title>
-      <link>https://news.ycombinator.com/item?id=51090336</link>
-      <description>&lt;p&gt;&lt;strong&gt;Three.js を使ったクレイアニメーション&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Claymation with Three.js&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51090336</guid>
-      <pubDate>Mon, 28 Dec 2026 16:52:49 GMT</pubDate>
+      <title>[Hacker News] (165pt) Ask HN：短くて情報量の多いおすすめの本は？</title>
+      <link>https://news.ycombinator.com/item?id=51109767</link>
+      <description>&lt;p&gt;&lt;strong&gt;Ask HN：短くて情報量の多いおすすめの本は？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Ask HN: Best short but information dense books?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
+      <pubDate>Tue, 29 Dec 2026 20:50:58 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (438pt) Ansibleの公式レジストリにおける大規模な情報漏洩</title>
-      <link>https://news.ycombinator.com/item?id=51090466</link>
-      <description>&lt;p&gt;&lt;strong&gt;Ansibleの公式レジストリにおける大規模な情報漏洩&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Major breach of Ansible's official registry&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51090466</guid>
-      <pubDate>Mon, 28 Dec 2026 17:00:54 GMT</pubDate>
+      <title>[Hacker News] (116pt) 私たちは、プライバシーは「手段」であって「目的」ではないということを忘れてしまっている [動画]</title>
+      <link>https://news.ycombinator.com/item?id=51108394</link>
+      <description>&lt;p&gt;&lt;strong&gt;私たちは、プライバシーは「手段」であって「目的」ではないということを忘れてしまっている [動画]&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: We have forgotten that privacy is a means, not a goal [video]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51108394</guid>
+      <pubDate>Tue, 29 Dec 2026 19:14:09 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (284pt) 2027年には何がパブリックドメインになるのでしょうか？</title>
-      <link>https://news.ycombinator.com/item?id=51092981</link>
-      <description>&lt;p&gt;&lt;strong&gt;2027年には何がパブリックドメインになるのでしょうか？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: What will enter the public domain in 2027?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51092981</guid>
-      <pubDate>Mon, 28 Dec 2026 19:39:32 GMT</pubDate>
+      <title>[Hacker News] (113pt) ConfusedTCP：デフォルト設定時のLinuxリモートカーネルメモリ破損</title>
+      <link>https://news.ycombinator.com/item?id=51109304</link>
+      <description>&lt;p&gt;&lt;strong&gt;ConfusedTCP：デフォルト設定時のLinuxリモートカーネルメモリ破損&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: ConfusedTCP: Linux remote kernel memory corruption on default configuration&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109304</guid>
+      <pubDate>Tue, 29 Dec 2026 20:17:47 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (277pt) DeepSeekエンジニアの思考</title>
-      <link>https://news.ycombinator.com/item?id=51093131</link>
-      <description>&lt;p&gt;&lt;strong&gt;DeepSeekエンジニアの思考&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The Mind of a DeepSeek Engineer&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093131</guid>
-      <pubDate>Mon, 28 Dec 2026 19:51:59 GMT</pubDate>
+      <title>[Hacker News] (96pt) QRコードを開発した日本のエンジニアは、父親と囲碁を打つことから着想を得た</title>
+      <link>https://news.ycombinator.com/item?id=51106581</link>
+      <description>&lt;p&gt;&lt;strong&gt;QRコードを開発した日本のエンジニアは、父親と囲碁を打つことから着想を得た&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Japan engineer behind QR code drew inspiration from Go board games with father&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51106581</guid>
+      <pubDate>Tue, 29 Dec 2026 17:06:32 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (20pt) インファレンス・コープ</title>
-      <link>https://news.ycombinator.com/item?id=51096845</link>
-      <description>&lt;p&gt;&lt;strong&gt;インファレンス・コープ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Inference Cooperative&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51096845</guid>
-      <pubDate>Tue, 29 Dec 2026 00:18:46 GMT</pubDate>
+      <title>[Hacker News] (69pt) なんでみんな同じゲームを作っているんだろう？</title>
+      <link>https://news.ycombinator.com/item?id=51110905</link>
+      <description>&lt;p&gt;&lt;strong&gt;なんでみんな同じゲームを作っているんだろう？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Why is everyone making the same game?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51110905</guid>
+      <pubDate>Tue, 29 Dec 2026 22:09:08 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (13pt) サイバー攻撃を受け、スプリンガー・ネイチャーのウェブサイトが数日間アクセス不能に</title>
-      <link>https://news.ycombinator.com/item?id=51097345</link>
-      <description>&lt;p&gt;&lt;strong&gt;サイバー攻撃を受け、スプリンガー・ネイチャーのウェブサイトが数日間アクセス不能に&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Springer Nature websites offline for days after cyberattack&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097345</guid>
-      <pubDate>Tue, 29 Dec 2026 01:05:50 GMT</pubDate>
+      <title>[Hacker News] (35pt) ソフトウェア革新の次の波は、レイヤーの削減から生まれるだろう</title>
+      <link>https://news.ycombinator.com/item?id=51105149</link>
+      <description>&lt;p&gt;&lt;strong&gt;ソフトウェア革新の次の波は、レイヤーの削減から生まれるだろう&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: The next wave of software innovation will come from removing layers&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51105149</guid>
+      <pubDate>Tue, 29 Dec 2026 15:33:56 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (7pt) エレクトロニクスの未来はヨーロッパにある：ハンブルクにある自立型工場 [動画]</title>
-      <link>https://news.ycombinator.com/item?id=51097384</link>
-      <description>&lt;p&gt;&lt;strong&gt;エレクトロニクスの未来はヨーロッパにある：ハンブルクにある自立型工場 [動画]&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The future of electronics is European: A sovereign factory in Hamburg [video]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097384</guid>
-      <pubDate>Tue, 29 Dec 2026 01:12:08 GMT</pubDate>
+      <title>[Hacker News] (32pt) 閉じたドア越しに人を検知する、6ポンドのレーダー式人感センサー</title>
+      <link>https://news.ycombinator.com/item?id=51098506</link>
+      <description>&lt;p&gt;&lt;strong&gt;閉じたドア越しに人を検知する、6ポンドのレーダー式人感センサー&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: A £6 radar motion sensor that detects people through a closed door&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51098506</guid>
+      <pubDate>Tue, 29 Dec 2026 03:36:59 GMT</pubDate>
     </item>
   </channel>
 </rss>
