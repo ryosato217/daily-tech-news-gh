@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-29</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-30</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:19:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:27:01 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (1440pt) テスト環境からの不正なデータ流出</title>
-      <link>https://news.ycombinator.com/item?id=51104011</link>
-      <description>&lt;p&gt;&lt;strong&gt;テスト環境からの不正なデータ流出&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Unauthorized exfiltration from a testing environment&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51104011</guid>
-      <pubDate>Tue, 29 Dec 2026 14:16:35 GMT</pubDate>
+      <title>[Hacker News] (815pt) 「Ladybird」がWindows版としてリリースされました</title>
+      <link>https://news.ycombinator.com/item?id=51120999</link>
+      <description>&lt;p&gt;&lt;strong&gt;「Ladybird」がWindows版としてリリースされました&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Ladybird is now available for Windows&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120999</guid>
+      <pubDate>Wed, 30 Dec 2026 16:50:14 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (514pt) ヨーロッパの電力事情、リアルタイム</title>
-      <link>https://news.ycombinator.com/item?id=51106419</link>
-      <description>&lt;p&gt;&lt;strong&gt;ヨーロッパの電力事情、リアルタイム&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Europe's Electricity, Live&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51106419</guid>
-      <pubDate>Tue, 29 Dec 2026 16:56:17 GMT</pubDate>
+      <title>[Hacker News] (624pt) LLMの仕組み：直感的でわかりやすいビジュアルガイド</title>
+      <link>https://news.ycombinator.com/item?id=51120884</link>
+      <description>&lt;p&gt;&lt;strong&gt;LLMの仕組み：直感的でわかりやすいビジュアルガイド&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: How LLMs work, an intuitive and visual guide&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120884</guid>
+      <pubDate>Wed, 30 Dec 2026 16:38:29 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (494pt) パスワードなしでroot権限を取得させてしまう、26年間放置されていたglibcのバグ</title>
-      <link>https://news.ycombinator.com/item?id=51109070</link>
-      <description>&lt;p&gt;&lt;strong&gt;パスワードなしでroot権限を取得させてしまう、26年間放置されていたglibcのバグ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: A 26-year-old glibc bug that gives you root without a password&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109070</guid>
-      <pubDate>Tue, 29 Dec 2026 20:01:30 GMT</pubDate>
+      <title>[Hacker News] (338pt) Shrooms.md – エージェントのための娯楽用ドラッグ</title>
+      <link>https://news.ycombinator.com/item?id=51120843</link>
+      <description>&lt;p&gt;&lt;strong&gt;Shrooms.md – エージェントのための娯楽用ドラッグ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Shrooms.md – recreational drugs for your agent&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120843</guid>
+      <pubDate>Wed, 30 Dec 2026 16:34:35 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (165pt) Ask HN：短くて情報量の多いおすすめの本は？</title>
-      <link>https://news.ycombinator.com/item?id=51109767</link>
-      <description>&lt;p&gt;&lt;strong&gt;Ask HN：短くて情報量の多いおすすめの本は？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Ask HN: Best short but information dense books?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
-      <pubDate>Tue, 29 Dec 2026 20:50:58 GMT</pubDate>
+      <title>[Hacker News] (270pt) USB-Cの深淵へ</title>
+      <link>https://news.ycombinator.com/item?id=51121362</link>
+      <description>&lt;p&gt;&lt;strong&gt;USB-Cの深淵へ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Down the USB-C rabbit hole&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51121362</guid>
+      <pubDate>Wed, 30 Dec 2026 17:21:28 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (116pt) 私たちは、プライバシーは「手段」であって「目的」ではないということを忘れてしまっている [動画]</title>
-      <link>https://news.ycombinator.com/item?id=51108394</link>
-      <description>&lt;p&gt;&lt;strong&gt;私たちは、プライバシーは「手段」であって「目的」ではないということを忘れてしまっている [動画]&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: We have forgotten that privacy is a means, not a goal [video]&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51108394</guid>
-      <pubDate>Tue, 29 Dec 2026 19:14:09 GMT</pubDate>
+      <title>[Hacker News] (254pt) RSSは最高のソーシャルメディア・ネットワーク／プラットフォーム／プロトコルです。その理由は以下の通りです。</title>
+      <link>https://news.ycombinator.com/item?id=51123718</link>
+      <description>&lt;p&gt;&lt;strong&gt;RSSは最高のソーシャルメディア・ネットワーク／プラットフォーム／プロトコルです。その理由は以下の通りです。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: RSS is the best social media network/platform/protocol, here's why&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51123718</guid>
+      <pubDate>Wed, 30 Dec 2026 20:12:23 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (113pt) ConfusedTCP：デフォルト設定時のLinuxリモートカーネルメモリ破損</title>
-      <link>https://news.ycombinator.com/item?id=51109304</link>
-      <description>&lt;p&gt;&lt;strong&gt;ConfusedTCP：デフォルト設定時のLinuxリモートカーネルメモリ破損&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: ConfusedTCP: Linux remote kernel memory corruption on default configuration&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109304</guid>
-      <pubDate>Tue, 29 Dec 2026 20:17:47 GMT</pubDate>
+      <title>[Hacker News] (87pt) NIST – 暗号アルゴリズムの移行</title>
+      <link>https://news.ycombinator.com/item?id=51125724</link>
+      <description>&lt;p&gt;&lt;strong&gt;NIST – 暗号アルゴリズムの移行&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: NIST – Cryptographic Algorithm Transitions&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125724</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:32 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (96pt) QRコードを開発した日本のエンジニアは、父親と囲碁を打つことから着想を得た</title>
-      <link>https://news.ycombinator.com/item?id=51106581</link>
-      <description>&lt;p&gt;&lt;strong&gt;QRコードを開発した日本のエンジニアは、父親と囲碁を打つことから着想を得た&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Japan engineer behind QR code drew inspiration from Go board games with father&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51106581</guid>
-      <pubDate>Tue, 29 Dec 2026 17:06:32 GMT</pubDate>
+      <title>[Hacker News] (81pt) 暗号学における「主人公症候群」の問題</title>
+      <link>https://news.ycombinator.com/item?id=51125003</link>
+      <description>&lt;p&gt;&lt;strong&gt;暗号学における「主人公症候群」の問題&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Cryptography's Main-Character-Syndrome Problem&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125003</guid>
+      <pubDate>Wed, 30 Dec 2026 21:55:29 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (69pt) なんでみんな同じゲームを作っているんだろう？</title>
-      <link>https://news.ycombinator.com/item?id=51110905</link>
-      <description>&lt;p&gt;&lt;strong&gt;なんでみんな同じゲームを作っているんだろう？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Why is everyone making the same game?&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51110905</guid>
-      <pubDate>Tue, 29 Dec 2026 22:09:08 GMT</pubDate>
+      <title>[Hacker News] (45pt) BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
+      <link>https://news.ycombinator.com/item?id=51125212</link>
+      <description>&lt;p&gt;&lt;strong&gt;BBB(3, 3) &gt; 10 ↑↑↑ 3&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: BBB(3, 3) &gt; 10 ↑↑↑ 3&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125212</guid>
+      <pubDate>Wed, 30 Dec 2026 22:09:49 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (35pt) ソフトウェア革新の次の波は、レイヤーの削減から生まれるだろう</title>
-      <link>https://news.ycombinator.com/item?id=51105149</link>
-      <description>&lt;p&gt;&lt;strong&gt;ソフトウェア革新の次の波は、レイヤーの削減から生まれるだろう&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: The next wave of software innovation will come from removing layers&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51105149</guid>
-      <pubDate>Tue, 29 Dec 2026 15:33:56 GMT</pubDate>
+      <title>[Hacker News] (26pt) SlopBench：モデル審査員は改訂版のエッセイを69～100％好むのに対し、人間の評価者はわずか8％にとどまる</title>
+      <link>https://news.ycombinator.com/item?id=51125566</link>
+      <description>&lt;p&gt;&lt;strong&gt;SlopBench：モデル審査員は改訂版のエッセイを69～100％好むのに対し、人間の評価者はわずか8％にとどまる&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125566</guid>
+      <pubDate>Wed, 30 Dec 2026 22:34:47 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (32pt) 閉じたドア越しに人を検知する、6ポンドのレーダー式人感センサー</title>
-      <link>https://news.ycombinator.com/item?id=51098506</link>
-      <description>&lt;p&gt;&lt;strong&gt;閉じたドア越しに人を検知する、6ポンドのレーダー式人感センサー&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: A £6 radar motion sensor that detects people through a closed door&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51098506</guid>
-      <pubDate>Tue, 29 Dec 2026 03:36:59 GMT</pubDate>
+      <title>[Hacker News] (15pt) SteamOSにAnubisをインストールする方法</title>
+      <link>https://news.ycombinator.com/item?id=51125868</link>
+      <description>&lt;p&gt;&lt;strong&gt;SteamOSにAnubisをインストールする方法&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: How to Install Anubis on SteamOS&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125868</guid>
+      <pubDate>Wed, 30 Dec 2026 23:00:52 GMT</pubDate>
     </item>
   </channel>
 </rss>
