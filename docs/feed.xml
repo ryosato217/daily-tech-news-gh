@@ -3,88 +3,88 @@
   <channel>
     <title>海外テックニュース（日本語）</title>
     <link>https://github.com</link>
-    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-30</description>
+    <description>HN・VentureBeat・Reddit から収集した海外テックニュース日本語訳 | 2026-12-31</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:27:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:20:15 GMT</lastBuildDate>
     <item>
-      <title>[Hacker News] (815pt) 「Ladybird」がWindows版としてリリースされました</title>
-      <link>https://news.ycombinator.com/item?id=51120999</link>
-      <description>&lt;p&gt;&lt;strong&gt;「Ladybird」がWindows版としてリリースされました&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Ladybird is now available for Windows&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120999</guid>
-      <pubDate>Wed, 30 Dec 2026 16:50:14 GMT</pubDate>
+      <title>[Hacker News] (1239pt) ChatGPT Desktopは、トレーニングと分析機能をオフにした状態でローカルのコードをアップロードします</title>
+      <link>https://news.ycombinator.com/item?id=51133672</link>
+      <description>&lt;p&gt;&lt;strong&gt;ChatGPT Desktopは、トレーニングと分析機能をオフにした状態でローカルのコードをアップロードします&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: ChatGPT Desktop uploads local code with training and analytics off&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51133672</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (624pt) LLMの仕組み：直感的でわかりやすいビジュアルガイド</title>
-      <link>https://news.ycombinator.com/item?id=51120884</link>
-      <description>&lt;p&gt;&lt;strong&gt;LLMの仕組み：直感的でわかりやすいビジュアルガイド&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: How LLMs work, an intuitive and visual guide&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120884</guid>
-      <pubDate>Wed, 30 Dec 2026 16:38:29 GMT</pubDate>
+      <title>[Hacker News] (551pt) クロード・シフト・ビーコンの証拠</title>
+      <link>https://news.ycombinator.com/item?id=51134890</link>
+      <description>&lt;p&gt;&lt;strong&gt;クロード・シフト・ビーコンの証拠&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Claude Sift Beacon Evidence&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51134890</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (338pt) Shrooms.md – エージェントのための娯楽用ドラッグ</title>
-      <link>https://news.ycombinator.com/item?id=51120843</link>
-      <description>&lt;p&gt;&lt;strong&gt;Shrooms.md – エージェントのための娯楽用ドラッグ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Shrooms.md – recreational drugs for your agent&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120843</guid>
-      <pubDate>Wed, 30 Dec 2026 16:34:35 GMT</pubDate>
+      <title>[Hacker News] (492pt) Grok 5</title>
+      <link>https://news.ycombinator.com/item?id=51138528</link>
+      <description>&lt;p&gt;&lt;strong&gt;Grok 5&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Grok 5&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51138528</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:39 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (270pt) USB-Cの深淵へ</title>
-      <link>https://news.ycombinator.com/item?id=51121362</link>
-      <description>&lt;p&gt;&lt;strong&gt;USB-Cの深淵へ&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Down the USB-C rabbit hole&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51121362</guid>
-      <pubDate>Wed, 30 Dec 2026 17:21:28 GMT</pubDate>
+      <title>[Hacker News] (418pt) River-1-Base：2.66Tパラメータのオープンウェイトモデル</title>
+      <link>https://news.ycombinator.com/item?id=51136885</link>
+      <description>&lt;p&gt;&lt;strong&gt;River-1-Base：2.66Tパラメータのオープンウェイトモデル&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: River-1-Base: 2.66T-parameter open-weight model&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51136885</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (254pt) RSSは最高のソーシャルメディア・ネットワーク／プラットフォーム／プロトコルです。その理由は以下の通りです。</title>
-      <link>https://news.ycombinator.com/item?id=51123718</link>
-      <description>&lt;p&gt;&lt;strong&gt;RSSは最高のソーシャルメディア・ネットワーク／プラットフォーム／プロトコルです。その理由は以下の通りです。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: RSS is the best social media network/platform/protocol, here's why&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51123718</guid>
-      <pubDate>Wed, 30 Dec 2026 20:12:23 GMT</pubDate>
+      <title>[Hacker News] (223pt) 『Opus 5.6』は、AnthropicやDarioに関するジョークには一切乗らない</title>
+      <link>https://news.ycombinator.com/item?id=51138850</link>
+      <description>&lt;p&gt;&lt;strong&gt;『Opus 5.6』は、AnthropicやDarioに関するジョークには一切乗らない&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Opus 5.6 refuses to engage in jokes about Anthropic or Dario&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51138850</guid>
+      <pubDate>Thu, 31 Dec 2026 21:12:35 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (87pt) NIST – 暗号アルゴリズムの移行</title>
-      <link>https://news.ycombinator.com/item?id=51125724</link>
-      <description>&lt;p&gt;&lt;strong&gt;NIST – 暗号アルゴリズムの移行&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: NIST – Cryptographic Algorithm Transitions&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125724</guid>
-      <pubDate>Wed, 30 Dec 2026 22:47:32 GMT</pubDate>
+      <title>[Hacker News] (46pt) 単なるミスか、それとも不正か？　科学論文に対するAI監査が多くの疑問を投げかけている</title>
+      <link>https://news.ycombinator.com/item?id=51139415</link>
+      <description>&lt;p&gt;&lt;strong&gt;単なるミスか、それとも不正か？　科学論文に対するAI監査が多くの疑問を投げかけている&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Honest errors or fraud? AI audits of scientific papers raise host of questions&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51139415</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:10 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (81pt) 暗号学における「主人公症候群」の問題</title>
-      <link>https://news.ycombinator.com/item?id=51125003</link>
-      <description>&lt;p&gt;&lt;strong&gt;暗号学における「主人公症候群」の問題&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: Cryptography's Main-Character-Syndrome Problem&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125003</guid>
-      <pubDate>Wed, 30 Dec 2026 21:55:29 GMT</pubDate>
+      <title>[Hacker News] (43pt) ダウ・ルイジアナ社における爆発、火災、および有毒なエチレンオキシドの放出 [pdf] (2023年)</title>
+      <link>https://news.ycombinator.com/item?id=51138194</link>
+      <description>&lt;p&gt;&lt;strong&gt;ダウ・ルイジアナ社における爆発、火災、および有毒なエチレンオキシドの放出 [pdf] (2023年)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51138194</guid>
+      <pubDate>Thu, 31 Dec 2026 20:11:10 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (45pt) BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
-      <link>https://news.ycombinator.com/item?id=51125212</link>
-      <description>&lt;p&gt;&lt;strong&gt;BBB(3, 3) &gt; 10 ↑↑↑ 3&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: BBB(3, 3) &gt; 10 ↑↑↑ 3&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125212</guid>
-      <pubDate>Wed, 30 Dec 2026 22:09:49 GMT</pubDate>
+      <title>[Hacker News] (35pt) Tattle HN: Opus 5.5 はライセンスのチェックを徹底的に行っています</title>
+      <link>https://news.ycombinator.com/item?id=51139671</link>
+      <description>&lt;p&gt;&lt;strong&gt;Tattle HN: Opus 5.5 はライセンスのチェックを徹底的に行っています&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Tattle HN: Opus 5.5 is aggressivly checking licenses&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51139671</guid>
+      <pubDate>Thu, 31 Dec 2026 22:33:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (26pt) SlopBench：モデル審査員は改訂版のエッセイを69～100％好むのに対し、人間の評価者はわずか8％にとどまる</title>
-      <link>https://news.ycombinator.com/item?id=51125566</link>
-      <description>&lt;p&gt;&lt;strong&gt;SlopBench：モデル審査員は改訂版のエッセイを69～100％好むのに対し、人間の評価者はわずか8％にとどまる&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125566</guid>
-      <pubDate>Wed, 30 Dec 2026 22:34:47 GMT</pubDate>
+      <title>[Hacker News] (26pt) ブラックドラムの求愛音が、タンパで聞こえるドンドンという低音の源かもしれない</title>
+      <link>https://news.ycombinator.com/item?id=51105134</link>
+      <description>&lt;p&gt;&lt;strong&gt;ブラックドラムの求愛音が、タンパで聞こえるドンドンという低音の源かもしれない&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Mating calls of black drum fish might be the source of Tampa’s thumping bass&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51105134</guid>
+      <pubDate>Tue, 29 Dec 2026 15:33:06 GMT</pubDate>
     </item>
     <item>
-      <title>[Hacker News] (15pt) SteamOSにAnubisをインストールする方法</title>
-      <link>https://news.ycombinator.com/item?id=51125868</link>
-      <description>&lt;p&gt;&lt;strong&gt;SteamOSにAnubisをインストールする方法&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;原題: How to Install Anubis on SteamOS&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125868</guid>
-      <pubDate>Wed, 30 Dec 2026 23:00:52 GMT</pubDate>
+      <title>[Hacker News] (23pt) 歴史における未解決の問題</title>
+      <link>https://news.ycombinator.com/item?id=51139625</link>
+      <description>&lt;p&gt;&lt;strong&gt;歴史における未解決の問題&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;原題: Open Problems in History&lt;br&gt;ソース: Hacker News&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51139625</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:34 GMT</pubDate>
     </item>
   </channel>
 </rss>
